@@ -52,25 +52,16 @@ from knowledge import read_all
 print(read_all(project_dir=project_dir))  # knowledge, gaps, and lessons for this project
 ```
 
-```
-nist-mcp_search_csrc            is the scheme already broken? round reports
-firecrawl-mcp_firecrawl_search  the forum post or comment that is not a paper
-```
-
 A recorded gap describes the scope and outcome of an earlier attempt. A search
 miss or unavailable tool is not a mathematical obstruction; reconsider it when
-the source, model, or capability changes. The round reports and a web search
-can be relevant because **a
-large share of competition cryptanalysis was never a paper** — it was a
-`pqc-forum` post or an official comment, and `e-print-mcp_search_eprint` will not
-find it.
+the source, model, or capability changes. For a competition submission, check
+the round reports, forum posts and official comments alongside the literature.
 
 ## Step 1 — Read the body, then write down what is claimed
 
-```
-e-print-mcp_eprint_fulltext(paper_id, query)    the BODY, from a local cache
-nist-mcp_csrc_fulltext(ref, query)           the same, for standards
-```
+Find the paper in the library and read the pages stating the theorem and its
+hypotheses. For a standard, resolve the edition before reading the passage.
+[Research retrieval guide](../investigate/reference/tools.md)
 
 An abstract identifies a result; it rarely states one precisely enough to audit.
 A reduction remembered rather than read is the failure this workbench is built

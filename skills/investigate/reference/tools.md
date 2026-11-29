@@ -1,44 +1,35 @@
 # Research retrieval by capability
 
-> Part of `investigate`. Work from the capability needed, not a provider or tool
-> name. Literal tool names elsewhere in this catalog are examples from the
-> reference **crypto-research-mcp** deployment; translate them to equivalent
-> connected MCP, native, or approved local tools when necessary.
+> Part of `investigate`. Use the tool names exposed by the current Claude
+> Science or CScience session. The reference deployment may prefix a name with
+> its server, for example `library-mcp_find_papers`.
 
 ## Discover the available route
 
-Before the first retrieval phase:
+For a paper, search the connected library first. Find the theorem or phrase,
+then open the physical pages carrying the statement, its hypotheses and the
+argument. Quote the inspected passage with its page and revision. A library
+summary or an abstract can help identify the work. If the library lacks it,
+try ePrint, a scholarly index, or the publisher's copy.
 
-1. Inspect the tools and MCP connectors available in the current host.
-2. Prefer a specialized literature, standards, citation, or repository tool
-   when it provides provenance and structured results.
-3. Otherwise use a general web-search tool, then a web-fetch tool or an
-   available local client for the exact source.
-4. If no route supplies the required capability, record it as `BLOCKED` in the
-   source-grounding record and tell the user which evidence remains unavailable.
-
-If the reference deployment's `portal_list_servers` exists, use it to refresh
-the live connector inventory when a tool name stops resolving. On other hosts,
-use their connector or tool-discovery surface. Do not guess renamed tools.
+For a standard, resolve the exact edition and read the normative pages.
+For competition comments, errata and repositories, search the open web and
+open the exact source. Record unavailable coverage in the source-grounding
+record. The [Claude Science environment guide](environment.md) describes how
+text, page links and file content reach the kernel through the remote connector.
 
 ## Reference capability map
 
 | Capability | Reference deployment | Acceptable equivalent |
 |---|---|---|
-| search cryptographic preprints | `e-print-mcp_search_eprint` | literature-search MCP or domain-constrained web search |
-| read preprint metadata | `e-print-mcp_get_eprint` | bibliographic or DOI/ePrint metadata tool |
-| read a paper body | `e-print-mcp_eprint_fulltext` | paper-reader MCP, HTML full text, or fetched PDF extraction |
-| obtain a paper PDF | `e-print-mcp_eprint_file` | source PDF URL plus a host PDF reader or local PDF tools |
-| inspect recent preprints | `e-print-mcp_recent_eprint` | date-filtered literature search |
-| search standards and round reports | `nist-mcp_search_csrc` | official-site search or standards MCP |
-| read normative text | `nist-mcp_csrc_fulltext` | official HTML/PDF plus document reader |
-| check a standard's currency | `nist-mcp_csrc_currency` | official revision/status page |
-| search broader scholarly literature | `firecrawl-mcp_firecrawl_research_search_papers` | scholarly-search MCP or web search |
-| find citing or related papers | `firecrawl-mcp_firecrawl_research_related_papers` | citation-graph or related-work tool |
-| read a paper outside the corpus | `firecrawl-mcp_firecrawl_research_read_paper` | fetched HTML/PDF plus document reader |
-| search non-paper sources | `firecrawl-mcp_firecrawl_search` | general web search |
-| fetch a specific page | `web-fetch-mcp_web_fetch`, `firecrawl-mcp_firecrawl_scrape` | native/MCP web fetch or approved local HTTP client |
-| find implementations and PoCs | `firecrawl-mcp_firecrawl_research_search_github` | repository search or general web search |
+| Find a paper or identify library holdings | `library-mcp` offers `find_papers(query)` | ePrint or a scholarly index |
+| Read or locate a result | `library-mcp` offers `search_in_paper(identifier, phrase)`, `paper_statements(identifier)` and `read_paper(identifier, start_page=1, page_count=1)`. Pages start at 1. | Read the corresponding PDF or HTML section |
+| Follow citations | `library-mcp` offers `paper_references(identifier)` and `related_papers(identifier, relation="cited_by")` | Bibliography or citation index |
+| Find a preprint, its metadata or PDF | `e-print-mcp` offers `search_eprint`, `recent_eprint`, `get_eprint` and `eprint_file` | Domain search, DOI or source PDF |
+| Search and read a preprint | `search_eprint_fulltext(paper_id, query)` finds passages. `eprint_fulltext(paper_id, start_page=1, page_count=1)` reads whole pages. | Publisher's copy or a local document reader |
+| Find and read standards and round reports | `nist-csrc-mcp` offers `nist_search(query, kind="passages")`, `nist_get_publication(query="FIPS 203")` and `nist_read(edition_id, page_index=0)`. Use `printed_page` for a printed label. | Official publication, revision history and page reader |
+| Search beyond the library | `paper-search-mcp` offers `search_papers`, `paper_details` and `paper_citations` | Scholarly search or bibliographies |
+| Search and open web pages | `firecrawl_search`, `firecrawl_scrape`, `web_fetch` or `fetch_page` when connected | Host web search, repository search or approved local fetch |
 
 **An abstract is not a paper.** Search results identify candidates; they rarely
 establish exact preconditions, models, constants, or scope. Open the body and
@@ -52,6 +43,8 @@ locator before using a source as load-bearing evidence.
 - **Repeated transport, authorization, or server failure:** stop that route
   after the repeated identical failure, preserve the diagnostic, and try one
   materially distinct connector or fetch route.
+- If the reader has queued a document, use its returned identifier to retry
+  later. Pending acquisition leaves the dependent theorem or parameter unchecked.
 - **All routes fail:** mark the source class and affected claims `BLOCKED`, flag
   them to the user, and continue only with work independent of that evidence.
 

@@ -161,6 +161,20 @@ does not prove the runtime loaded it.
 under `projects/<project-id>/`. The root agent resolves the project ID
 once and passes the absolute directory to delegates.
 
+### Replay the proof examples
+
+From this checkout, run `python3 tools/replay_proofs.py --only sat-lean` to
+check the SHA-256 choice identity against its LRAT certificate in Lean.
+With the skills installed in Claude Science or CScience, run
+`python3 scripts/replay_proofs.py --only sat-lean` from the installed
+`proof-artifact-replay-and-publication` directory. Both entry points write
+per-case logs and a `summary.json` in a fresh evidence directory.
+
+The examples also cover Lean theorem and axiom checks, SAT/LRAT, VeriPB,
+EasyCrypt games, SHA-256 padding in SAW, and an Isabelle quantum-oracle proof.
+Choose a case and its toolchain from the [worked proof guide](skills/formal-methods-router/references/proof-workflows.md)
+and [replay commands](skills/proof-artifact-replay-and-publication/references/local-replay.md).
+
 ## Maintainer manifests, reports, and tools
 
 These files support reproducible maintenance and attack-catalog consistency.
@@ -241,7 +255,8 @@ tool can produce it as disposable build output without changing runtime behavior
 | Tool | Reads | Writes or checks | Use it when |
 |---|---|---|---|
 | `import_skill_packs.py` | Extracted packs under `.agents/`, or installed skills when checking | Copies self-contained skills into `skills/`; writes, verifies, or explicitly refreshes installed hashes in `config/imported-skills.json` | Performing a fresh import, verifying imported trees, or recording a reviewed local divergence |
-| `audit_skills.py` | `skills/`, routing cases, the Claude Science adapter contract, and the import manifest | Writes `config/skill-registry.json` and `reports/skill-inventory.json`; checks names, descriptions, links, collisions, routing identifiers, and required adapter API/behavior text | After any skill change and before committing |
+| `audit_skills.py` | Skills, README, test guides, routing cases, Claude Science adapter contract and import manifest | Regenerates the registry and inventory. Checks identifiers, metadata, linked files and headings, and the adapter contract. | After any skill change and before committing |
+| `replay_proofs.py` | Bundled proof sources, certificates and pinned toolchains | Runs the selected checkers and records their logs and verdicts in a new directory | Replaying a proof example or checking its rejection cases |
 | `check_cscience_probe.py` | A captured CScience response and optional runtime trace | Exact-response check plus optional normalized load-event evidence; see `tests/evaluation-contract.md` | Testing a particular model alias and effort configuration |
 | `score_routing_response.py` | A routing case, captured investigation response, and optional trace | Report-format smoke check plus optional normalized load-event evidence; scientific progress is not assessed | Comparing Claude/GPT behavior or reproducing a routing regression |
 
@@ -279,6 +294,7 @@ Run the deterministic checks from the repository root:
 ```bash
 python3 tools/import_skill_packs.py --check
 python3 tools/audit_skills.py
+python3 -m unittest discover -s tests
 python3 skills/workbench-knowledge/scripts/knowledge.py --selftest
 python3 skills/workbench-knowledge/scripts/board.py --selftest
 ```

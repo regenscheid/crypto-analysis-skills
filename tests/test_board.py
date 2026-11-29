@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -32,6 +33,14 @@ class BoardTests(unittest.TestCase):
 
     def idea(self, idea_id: str, title: str = "Test an invariant") -> dict:
         return {"idea_id": idea_id, "title": title, "builds_on": []}
+
+    def test_installed_board_selftest(self) -> None:
+        installed = Path(self.temporary.name) / "profile" / "skills" / "workbench-knowledge" / "scripts"
+        shutil.copytree(BOARD_SCRIPT, installed)
+        check = subprocess.run([sys.executable, installed / "board.py", "--selftest"],
+                               cwd=self.temporary.name, capture_output=True, text=True)
+        self.assertEqual(check.returncode, 0, check.stderr)
+        self.assertIn("append and snapshot: PASS", check.stdout)
 
     def test_project_folder_and_identifiers_are_explicit(self) -> None:
         self.assertEqual(self.project, Path(self.temporary.name) / "projects" / "proj_test")

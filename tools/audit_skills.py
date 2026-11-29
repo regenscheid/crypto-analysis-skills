@@ -9,12 +9,14 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+from urllib.parse import unquote as unquote_url
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 NAME_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 FIELD_PATTERN = re.compile(r"^(name|description):\s*(.+?)\s*$")
 MARKDOWN_LINK_PATTERN = re.compile(r"\[[^]]*]\(([^)]+)\)")
+FENCED_CODE = re.compile(r"^ {0,3}(`{3,}|~{3,})[^\n]*\n.*?^ {0,3}\1[ \t]*$", re.MULTILINE | re.DOTALL)
 
 
 def unquote(value: str) -> str:
@@ -42,16 +44,48 @@ def parse_frontmatter(path: Path) -> dict[str, str]:
     return fields
 
 
-def relative_links(path: Path) -> list[str]:
+def relative_links(path: Path, *, with_fragments: bool = False) -> list[str]:
     links = []
-    for target in MARKDOWN_LINK_PATTERN.findall(path.read_text(encoding="utf-8")):
-        target = target.strip().split("#", 1)[0]
-        if not target or target.startswith(("#", "/", "http://", "https://", "mailto:")):
+    prose = FENCED_CODE.sub("", path.read_text(encoding="utf-8"))
+    for target in MARKDOWN_LINK_PATTERN.findall(prose):
+        target = target.strip()
+        if target.startswith(("/", "http://", "https://", "mailto:")):
             continue
         if " " in target and not target.startswith("<"):
             continue
-        links.append(target.strip("<>"))
+        target = target.strip("<>")
+        if not with_fragments:
+            target = target.partition("#")[0]
+        if target:
+            links.append(target)
     return links
+
+
+def heading_anchors(path: Path) -> set[str]:
+    prose = FENCED_CODE.sub("", path.read_text(encoding="utf-8"))
+    anchors = set()
+    for title in re.findall(r"^ {0,3}#{1,6}[ \t]+(.+)$", prose, re.MULTILINE):
+        title = re.sub(r"[ \t]+#+[ \t]*$", "", title)
+        slug = re.sub(r"[^\w -]", "", title.strip().lower()).replace(" ", "-")
+        anchor = slug
+        index = 0
+        while anchor in anchors:
+            index += 1
+            anchor = f"{slug}-{index}"
+        anchors.add(anchor)
+    return anchors
+
+
+def missing_relative_links(path: Path) -> list[str]:
+    missing = []
+    for target in relative_links(path, with_fragments=True):
+        link, _, fragment = target.partition("#")
+        destination = path.parent / unquote_url(link) if link else path
+        if not destination.exists() or (
+            fragment and destination.suffix == ".md" and unquote_url(fragment) not in heading_anchors(destination)
+        ):
+            missing.append(target)
+    return missing
 
 
 def audit(skills_root: Path) -> tuple[dict[str, object], list[str], list[str]]:
@@ -88,12 +122,11 @@ def audit(skills_root: Path) -> tuple[dict[str, object], list[str], list[str]]:
             warnings.append(f"{directory}: SKILL.md is {line_count} lines; prefer progressive disclosure")
 
         missing_links = []
-        for markdown in path.parent.rglob("*.md"):
-            for link in relative_links(markdown):
-                if not (markdown.parent / link).exists():
-                    rendered = f"{markdown.relative_to(path.parent)} -> {link}"
-                    missing_links.append(rendered)
-                    warnings.append(f"{directory}: missing relative link {rendered}")
+        for markdown in sorted(path.parent.rglob("*.md")):
+            for link in missing_relative_links(markdown):
+                rendered = f"{markdown.relative_to(path.parent)} -> {link}"
+                missing_links.append(rendered)
+                errors.append(f"{directory}: broken link {rendered}")
 
         records.append(
             {
@@ -177,6 +210,11 @@ def main() -> int:
     skill_names = {str(record["name"]) for record in report["skills"]}
     errors.extend(validate_routing_cases(args.routing_cases, skill_names))
     errors.extend(validate_adapter_contract(args.adapter_contract))
+    root = args.skills_root.parent
+    for markdown in [root / "README.md", *sorted((root / "tests").glob("*.md"))]:
+        if markdown.is_file():
+            for link in missing_relative_links(markdown):
+                errors.append(f"{markdown.relative_to(root)}: broken link {link}")
     report["errors"] = len(errors)
 
     args.output.parent.mkdir(parents=True, exist_ok=True)

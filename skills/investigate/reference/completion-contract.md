@@ -128,7 +128,10 @@ ordinary proposal or mathematical explanation supplied through the host.
 - State the exact theorem and correspondence boundary.
 - Pin the normative source and the imported theorem or implementation revision.
 - Pin the toolchain and declare axioms or assumptions.
-- Replay from a clean state.
+- Replay from a clean state against the expected theorem type or encoded instance.
+  The [worked proof guide](../../formal-methods-router/references/proof-workflows.md)
+  gives backend-specific examples. Save the checker command, verdict and relevant
+  log with the project artifact so a reviewer can trace the result.
 - Report the trusted computing base and unformalized gaps.
 
 If a gate cannot be satisfied, return a scoped partial result with the blocking

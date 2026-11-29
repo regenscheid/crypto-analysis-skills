@@ -14,6 +14,12 @@ metadata:
 
 # Formal Methods Router
 
+For a request to write or check a proof, select the obligation in the
+[worked proof guide](references/proof-workflows.md). It pairs each example
+with its source, checker and independent review procedure. Discover the
+checker in the executing Claude Science or CScience environment using
+[the computation guide](../investigate/reference/computation.md).
+
 ## Purpose
 
 Chooses whether formalization is worthwhile and, when it is, routes the task to an appropriate proof, certificate, implementation, protocol, or witness workflow without imposing formal methods on ordinary cryptanalysis.

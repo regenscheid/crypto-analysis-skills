@@ -147,10 +147,9 @@ may use different connectors; map them by capability as described in `tools.md`.
 
 Two consequences worth holding:
 
-- **A tool that vanishes may reflect connector drift.** If the reference
-  deployment exposes `portal_list_servers`, read its live list; otherwise use
-  the host's tool-discovery surface. The names in `tools.md` are examples, not a
-  portable API contract.
+- **A tool that vanishes may reflect connector drift.** Refresh the connected
+  tool inventory in the current session and match the operation using the
+  [retrieval guide](tools.md).
 - **Nothing here shares a filesystem with you.** A remote server cannot hand back
   a local path, so file-shaped results arrive as URLs or as text. `host.mcp()`
   flattens tool results to a string and drops binary content (above), so text and

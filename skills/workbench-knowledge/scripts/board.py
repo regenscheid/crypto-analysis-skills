@@ -497,10 +497,21 @@ def board_snapshot(project_dir: str | os.PathLike[str],
 
 
 def board_selftest() -> bool:
-    """Run the focused local regression suite; returns True on success."""
+    """Run the checkout's regression suite or exercise the installed skill."""
+    tests = Path(__file__).resolve().parents[3] / "tests"
+    if not (tests / "test_board.py").is_file():
+        with tempfile.TemporaryDirectory() as tmp:
+            project = project_dir_for_id("selftest", tmp)
+            idea = new_idea_id()
+            board_append(project, "session-1", "idea",
+                         {"idea_id": idea, "title": "Self-test idea", "builds_on": []})
+            snapshot = board_snapshot(project)
+            passed = [item["idea_id"] for item in snapshot["open_ideas"]] == [idea]
+        print("append and snapshot:", "PASS" if passed else "FAIL")
+        return passed
+
     import unittest
-    suite = unittest.defaultTestLoader.discover(
-        str(Path(__file__).resolve().parents[3] / "tests"), pattern="test_board.py")
+    suite = unittest.defaultTestLoader.discover(str(tests), pattern="test_board.py")
     return unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful()
 
 

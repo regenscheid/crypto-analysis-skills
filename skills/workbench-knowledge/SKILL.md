@@ -219,6 +219,10 @@ python3 skills/workbench-knowledge/scripts/knowledge.py --selftest
 python3 skills/workbench-knowledge/scripts/board.py --selftest
 ```
 
+From the installed `workbench-knowledge` directory, use
+`python3 scripts/board.py --selftest`. It appends an idea to a temporary
+project and checks that the board snapshot contains it.
+
 ---
 
 ## If the write fails, say so loudly

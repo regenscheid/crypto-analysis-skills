@@ -42,13 +42,8 @@ Use compatible prior inspection with identifiable provenance when the statement,
 revision, and scope match. Reopen the affected source for a changed dependency,
 conflicting evidence, suspected attribution error, or an explicit fresh audit.
 Follow [paper use and verification](../investigate/reference/paper-use-and-verification.md).
-When fresh retrieval is needed, use available source connectors; a cited paper
-is a checkable attribution:
-
-```
-e-print-mcp_search_eprint(query)      e-print-mcp_get_eprint(paper_id)  # 26,419 papers, 1996-present
-nist-mcp_search_csrc(query)        nist-mcp_csrc_fulltext(ref)    # 924 publications, full text
-```
+For a fresh attribution check, resolve the paper or standard and open the page
+that states the result. [Research retrieval guide](../investigate/reference/tools.md)
 
 - **Does the reference resolve?** Inspect the returned record. A failed lookup
   leaves the reference unresolved through that route; it does not establish

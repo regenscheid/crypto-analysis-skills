@@ -47,11 +47,6 @@ Follow [workbench-knowledge's project setup](../workbench-knowledge/SKILL.md#rea
 to import its helpers and resolve the stable `project_dir` before reading or
 writing research records.
 
-```
-nist-mcp_search_csrc             already broken? the round-status reports say
-firecrawl-mcp_firecrawl_search   pqc-forum posts and official comments
-e-print-mcp_search_eprint        the preprint literature
-```
 ```python
 from knowledge import read_all
 print(read_all(project_dir=project_dir))  # knowledge, gaps, and lessons for this project
@@ -66,7 +61,7 @@ saved the run.
 **Ask whether it is already broken before costing it.** The cheapest possible
 outcome is discovering the target is broken and the attack is already written
 down. A large share of competition cryptanalysis was never a paper — it was a
-`pqc-forum` post or an official comment — so `e-print-mcp_search_eprint` alone
+`pqc-forum` post or an official comment — so a preprint search alone
 will miss it. Check the NIST round-status reports (IR 8240/8309/8413/8528/8610)
 and search the web. **A miss is not evidence of security**; it is a claim about
 your search, and it must name its channels.
@@ -75,18 +70,9 @@ If the KB answers your question, you are done. Say so and stop.
 
 ## 2. Find the reduction, and read it — do not recall it
 
-Search the corpora for how the target reduces to something standard:
-
-```
-e-print-mcp_search_eprint("<scheme> key recovery reduces to")
-e-print-mcp_search_eprint("<scheme> MinRank attack")
-```
-
-Read what you find — and there is now a mechanism behind that word:
-
-```
-e-print-mcp_eprint_fulltext(paper_id, query)    the paper's BODY, from a local cache
-```
+Find the reduction in the library or ePrint, then open the theorem and the
+page defining its cost model. Record the revision and page used for each
+load-bearing input. [Research retrieval guide](../investigate/reference/tools.md)
 
 A reduction remembered rather than read is the failure this whole workbench is
 built against, and abstracts are enough to *identify* a reduction but rarely
@@ -94,12 +80,8 @@ enough to *parameterise* it. This project spent a session deriving a cost model
 from an abstract, getting a reduction one equation wrong, and only finding out
 when a human handed over the PDF. The body had the theorem in it the whole time.
 
-First read of a paper takes **up to about two minutes** — the watcher polls the
-queue every 60 seconds and the browser fetch itself is 20-40 seconds (measured).
-Every read after that is instant. Come back on a later pass rather than
-concluding it is broken because it is not there yet. If the body is genuinely
-unreachable, say the parameterisation is unverified and mark it so downstream —
-but check the cache before claiming that.
+If the reader reports a queued fetch, return to the paper on a later pass.
+Record which parameters still depend on an unread page.
 
 ## 3. Instantiate — this is the step that was missing
 

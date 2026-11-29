@@ -1,8 +1,8 @@
 {
-  "description_words": 4901,
+  "description_words": 4898,
   "errors": 0,
   "schema_version": 1,
-  "skill_body_lines": 13631,
+  "skill_body_lines": 13616,
   "skill_count": 162,
   "skills": [
     {
@@ -25,7 +25,7 @@
       "description": "Work out whether a paper proves what it claims \u2014 separate the informal claim from the theorem, name the notion and the model, run the mismatch checklist, carry the reduction's loss into the concrete parameters, and say which claims are worth settling. Use when asked to audit whether a paper or security argument supports its claims. Reading or applying a published result alone does not assign this audit.",
       "description_words": 68,
       "domain": "core",
-      "lines": 198,
+      "lines": 189,
       "missing_relative_links": [],
       "name": "analyze-paper"
     },
@@ -97,7 +97,7 @@
       "description": "Analyzes Hamming-metric code-based PKE/KEMs\u2014including McEliece/Niederreiter, Classic McEliece, QC-MDPC/BIKE-like systems, and HQC\u2014through decoding, hidden-code structure, key indistinguishability, quasi-cyclic algebra, decryption failures, reaction attacks, and CCA transforms.",
       "description_words": 25,
       "domain": "public-key",
-      "lines": 64,
+      "lines": 69,
       "missing_relative_links": [],
       "name": "code-based-kem-and-pke-analysis"
     },
@@ -169,7 +169,7 @@
       "description": "Review a supplied cryptographic analysis for cost-model, precondition, security-notion, parameter-provenance, and citation defects. Use for an assigned analysis review; merely citing or applying a paper does not require a fresh citation or paper audit.",
       "description_words": 34,
       "domain": "core",
-      "lines": 227,
+      "lines": 222,
       "missing_relative_links": [],
       "name": "crypto-review"
     },
@@ -217,7 +217,7 @@
       "description": "Produce a concrete cost for a target nothing has costed yet \u2014 search what is already known, find and read a reduction to a problem that IS costed, instantiate it with real parameters, verify at toy scale, and write the result back as an entry or a gap. Use when an attack's structure is understood but its cost cannot be obtained.",
       "description_words": 61,
       "domain": "core",
-      "lines": 241,
+      "lines": 223,
       "missing_relative_links": [],
       "name": "derive-cost"
     },
@@ -265,7 +265,7 @@
       "description": "Develops and checks computational cryptographic proofs in EasyCrypt using modules, probabilistic programs, relational judgments, equivalence reasoning, and concrete bounds.",
       "description_words": 19,
       "domain": "formal",
-      "lines": 88,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "easycrypt-proof-development"
     },
@@ -297,7 +297,7 @@
       "description": "Derives and checks exact probabilities, combinatorial counts, statistical distances, tail bounds, union bounds, and failure probabilities without silently replacing dependent structure by independence or floating approximations.",
       "description_words": 26,
       "domain": "formal",
-      "lines": 88,
+      "lines": 92,
       "missing_relative_links": [],
       "name": "exact-probability-counting-and-tail-bound-certification"
     },
@@ -369,7 +369,7 @@
       "description": "Chooses whether formalization is worthwhile and, when it is, routes the task to an appropriate proof, certificate, implementation, protocol, or witness workflow without imposing formal methods on ordinary cryptanalysis.",
       "description_words": 29,
       "domain": "formal",
-      "lines": 90,
+      "lines": 96,
       "missing_relative_links": [],
       "name": "formal-methods-router"
     },
@@ -441,7 +441,7 @@
       "description": "Evaluates hash functions, compression functions, XOFs, and public permutations for collision, preimage, second-preimage, distinguishing, multicollision, herding, rebound, and sponge-specific weaknesses. Use when: The target is a hash function, XOF, compression function, sponge/duplex construction, public permutation, or hash-based composition. Always distinguish the primitive/permutation property from the full construction property.",
       "description_words": 48,
       "domain": "symmetric",
-      "lines": 65,
+      "lines": 67,
       "missing_relative_links": [],
       "name": "hash-and-permutation-analysis"
     },
@@ -625,7 +625,7 @@
       "description": "Analyzes MLWE/MLWR and related lattice PKE/KEMs from base encryption through compression, decryption failure, CCA transforms, ciphertext validity, algebraic structure, and implementation-visible oracle behavior.",
       "description_words": 23,
       "domain": "public-key",
-      "lines": 64,
+      "lines": 66,
       "missing_relative_links": [],
       "name": "lattice-kem-and-pke-analysis"
     },
@@ -657,7 +657,7 @@
       "description": "Imports externally generated SAT, pseudo-Boolean, algebraic, or other certificates into Lean and proves the connection from the encoded problem back to the original cryptographic proposition.",
       "description_words": 25,
       "domain": "formal",
-      "lines": 90,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "lean-certificate-import-and-reflection"
     },
@@ -665,7 +665,7 @@
       "description": "Builds maintainable Lean 4 definitions and theorems for cryptographic algorithms, attack witnesses, algebraic structures, encodings, and exact correctness properties.",
       "description_words": 19,
       "domain": "formal",
-      "lines": 90,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "lean-cryptographic-formalization"
     },
@@ -721,7 +721,7 @@
       "description": "Develop an explicitly stated mathematical question into definitions, lemmas, derivations, counterexamples, or scoped partial results. Use for a stated mathematical problem, proof exploration, an incomplete argument, or extended derivation work. Formal proof assistants are optional.",
       "description_words": 35,
       "domain": "core",
-      "lines": 94,
+      "lines": 95,
       "missing_relative_links": [],
       "name": "mathematical-research-development"
     },
@@ -737,7 +737,7 @@
       "description": "Analyzes symmetric constructions and interfaces for privacy, authenticity, nonce behavior, tag bounds, domain separation, multi-user effects, and misuse resistance. Use when: The target composes a block cipher, tweakable cipher, stream cipher, hash, or permutation into encryption, authentication, key wrap, storage, record protection, or AEAD. This skill emphasizes game/interface analysis and generic/algebraic attacks rather than only reduced-round primitive attacks.",
       "description_words": 58,
       "domain": "symmetric",
-      "lines": 65,
+      "lines": 67,
       "missing_relative_links": [],
       "name": "mode-mac-and-aead-analysis"
     },
@@ -833,7 +833,7 @@
       "description": "Analyzes public-key encryption against one-way, IND-CPA, IND-CCA, non-malleability, plaintext-validity, padding-oracle, rerandomization, and adaptive-decryption attacks across classical and post-quantum schemes.",
       "description_words": 19,
       "domain": "public-key",
-      "lines": 60,
+      "lines": 62,
       "missing_relative_links": [],
       "name": "pke-security-and-adaptive-oracle-analysis"
     },
@@ -865,7 +865,7 @@
       "description": "Performs clean, isolated replay of proof and certificate artifacts and publishes a claim-scoped bundle containing theorem statements, sources, assumptions, hashes, logs, and non-claims.",
       "description_words": 23,
       "domain": "formal",
-      "lines": 87,
+      "lines": 93,
       "missing_relative_links": [],
       "name": "proof-artifact-replay-and-publication"
     },
@@ -897,7 +897,7 @@
       "description": "Certifies pseudo-Boolean feasibility, optimization, counting-related transformations, and lower/upper bounds using VeriPB proof logs and optional PBLean reconstruction.",
       "description_words": 17,
       "domain": "formal",
-      "lines": 86,
+      "lines": 90,
       "missing_relative_links": [],
       "name": "pseudo-boolean-veripb-certification"
     },
@@ -969,7 +969,7 @@
       "description": "Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum reductions without silently reusing classical ROM reasoning.",
       "description_words": 18,
       "domain": "formal",
-      "lines": 89,
+      "lines": 93,
       "missing_relative_links": [],
       "name": "qrom-and-post-quantum-proof-modeling"
     },
@@ -977,7 +977,7 @@
       "description": "Formalizes quantum cryptanalytic algorithms, reversible oracles, circuit transformations, correctness probabilities, and resource counts using SQIR/VOQC, QWIRE, Qbricks, or related proof frameworks.",
       "description_words": 21,
       "domain": "formal",
-      "lines": 89,
+      "lines": 94,
       "missing_relative_links": [],
       "name": "quantum-algorithm-circuit-and-resource-verification"
     },
@@ -1049,7 +1049,7 @@
       "description": "Certifies Boolean satisfiability witnesses or unsatisfiability results using independent evaluation and LRAT/FRAT-derived proof checking, optionally importing the result into Lean.",
       "description_words": 20,
       "domain": "formal",
-      "lines": 86,
+      "lines": 90,
       "missing_relative_links": [],
       "name": "sat-lrat-certification"
     },
@@ -1057,7 +1057,7 @@
       "description": "Uses Cryptol specifications and SAW symbolic execution/refinement to verify C/LLVM, Rust/MIR, Java, or other supported implementations against executable bit-level cryptographic models.",
       "description_words": 21,
       "domain": "formal",
-      "lines": 86,
+      "lines": 91,
       "missing_relative_links": [],
       "name": "saw-cryptol-program-refinement"
     },
@@ -1265,15 +1265,15 @@
       "description": "Establish whether a claimed attack actually works \u2014 state its preconditions, decide whether analysis or an implementation settles the question, then do that one, and report what the result does and does not imply at full parameters. Use when a paper, a post, or an earlier session asserts an attack and the question is whether to believe it.",
       "description_words": 58,
       "domain": "core",
-      "lines": 253,
+      "lines": 240,
       "missing_relative_links": [],
       "name": "validate-attack"
     },
     {
-      "description": "Check whether one specified claim in a paper, report, or security argument is correct. Audit its reasoning or reproduce the relevant evidence and report supported, refuted, or unresolved. Use for an assigned claim-verification task; merely citing or applying a published result does not require auditing that result.",
-      "description_words": 47,
+      "description": "Check whether one specified claim in a paper, report or security argument is correct, by auditing its reasoning or reproducing its evidence, and report supported, refuted or unresolved. Use for an assigned claim check; citing or applying a published result does not require one.",
+      "description_words": 44,
       "domain": "core",
-      "lines": 309,
+      "lines": 266,
       "missing_relative_links": [],
       "name": "verify-claim"
     },
@@ -1297,7 +1297,7 @@
       "description": "Read and extend the crypto workbench's durable knowledge \u2014 what has been established and how, what was looked for and not found, and lessons worth carrying between sessions. Use at the start of any substantive work to check what is already known, and whenever an investigation settles something, fails to find something, or teaches a gotcha worth not rediscovering.",
       "description_words": 59,
       "domain": "core",
-      "lines": 253,
+      "lines": 257,
       "missing_relative_links": [],
       "name": "workbench-knowledge"
     }

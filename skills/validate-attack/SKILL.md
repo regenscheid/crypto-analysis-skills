@@ -58,22 +58,10 @@ from knowledge import read_all
 print(read_all(project_dir=project_dir))
 ```
 
-```
-nist-mcp_search_csrc            is it already broken? the round reports say
-firecrawl-mcp_firecrawl_search  the forum post or comment that is not a paper
-e-print-mcp_search_eprint       the published attack, if there is one
-```
-
-If the attack is already published, read it instead of rebuilding it. **For
-roughly half of the schemes in a standardization round, the cryptanalysis was
-never a paper** — it was a `pqc-forum` post or an official comment, so
-`e-print-mcp_search_eprint` will not find it however well you phrase the query.
-
-A miss there is therefore not evidence of no attack. Two channels reach that
-material: the NIST round reports, which say why a scheme did not advance
-(`nist-mcp_search_csrc`), and a web search for the forum thread itself
-(`firecrawl-mcp_firecrawl_search`). Do not fall back on memory for this — it is
-the case where recall is least reliable and hardest to check.
+Read the primary source when the result is already published. During a
+standardization round that source may be a forum post or an official comment.
+The round report can identify it. Record which channels a negative search
+covered. [Research retrieval guide](../investigate/reference/tools.md)
 
 ## Step 1 — State the attack precisely enough to be wrong
 
@@ -89,8 +77,7 @@ Write it out before deciding anything. If you cannot, that is the finding.
 - **Claimed cost**, with its **model**. A bare exponent is not a cost. Name the
   model — gate count, RAM operations, field multiplications, and over which
   field — because a figure without one cannot be compared to anything.
-- **The source**, opened this session. `e-print-mcp_eprint_fulltext`, not recall. An abstract
-  identifies an attack; it rarely states preconditions.
+- **The source**, opened at the page or passage stating its preconditions.
 
 ## Step 2 — Choose the route, and say why
 
