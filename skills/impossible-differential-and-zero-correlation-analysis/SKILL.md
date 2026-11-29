@@ -1,6 +1,6 @@
 ---
 name: impossible-differential-and-zero-correlation-analysis
-description: "Constructs exact miss-in-the-middle impossible differentials and zero-correlation linear properties, then evaluates elimination and statistical recovery attacks. Use when: Forward and backward propagation sets may contradict, deterministic diffusion creates unreachable transitions, or a linear hull may have provably zero correlation over a key class."
+description: "Reviews impossible differentials and zero-correlation linear properties of symmetric primitives. Distinguishes a contradiction in difference propagation from an exactly zero correlation over a linear hull."
 metadata:
   version: "0.1"
   display-name: "Impossible Differential and Zero-Correlation Analysis"

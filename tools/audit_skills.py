@@ -13,6 +13,7 @@ from urllib.parse import unquote as unquote_url
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
+DESCRIPTION_MAX = 300
 NAME_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 FIELD_PATTERN = re.compile(r"^(name|description):\s*(.+?)\s*$")
 MARKDOWN_LINK_PATTERN = re.compile(r"\[[^]]*]\(([^)]+)\)")
@@ -114,6 +115,8 @@ def audit(skills_root: Path) -> tuple[dict[str, object], list[str], list[str]]:
             errors.append(f"{directory}: frontmatter name is {name!r}")
         if not description:
             errors.append(f"{directory}: missing description")
+        elif len(description) > DESCRIPTION_MAX:
+            errors.append(f"{directory}: description is {len(description)} characters, over {DESCRIPTION_MAX}")
         elif len(description.split()) < 8:
             warnings.append(f"{directory}: description may under-trigger ({len(description.split())} words)")
         elif len(description.split()) > 100:

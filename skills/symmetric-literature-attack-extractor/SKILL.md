@@ -1,6 +1,6 @@
 ---
 name: symmetric-literature-attack-extractor
-description: "Extracts a published or discovered symmetric-cryptanalysis result into a normalized, source-grounded attack record suitable for reproduction and transfer. Use when: Reading a paper, preprint, thesis, standards comment, issue, code artifact, talk, or internal agent report that claims a cryptanalytic property or attack. Run it before attempting to adapt the result."
+description: "Extracts a source-grounded record of a published symmetric cryptanalysis result. Captures its claim, source locations, scope, assumptions and reported costs for later review."
 metadata:
   version: "0.1"
   display-name: "Literature Attack Extractor"
@@ -32,6 +32,10 @@ Reuse previously inspected compatible source material. A missing code artifact
 or missing locator remains explicit; it is not a reason to invent evidence.
 
 ## Operating procedure
+
+Look up papers in the connected library first, including a paper supplied by
+its ePrint number. If it is missing, consult the archive or publisher.
+[Research retrieval guide](../investigate/reference/tools.md)
 
 1. **Collect the source family.** Obtain the earliest public version, latest ePrint/final version, errata, supplementary material, code, test vectors, slides only when they add information, designer responses, and independent follow-up work.
 2. **Freeze provenance.** Record title, authors, date, version/hash, exact page/section/theorem/table/algorithm, and artifact commit. Preserve what changed between revisions.

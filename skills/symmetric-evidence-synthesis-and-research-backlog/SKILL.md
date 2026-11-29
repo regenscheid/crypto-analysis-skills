@@ -1,6 +1,6 @@
 ---
 name: symmetric-evidence-synthesis-and-research-backlog
-description: "Converts attack records, proofs, reproductions, failures, and disagreements into claim-level judgments and a prioritized falsifiable research agenda. Use when: Enough evidence exists to update a review, recommendation, standards comment, research plan, or team knowledge base. It should be the only skill that writes final claim-level conclusions."
+description: "Synthesizes proofs, published results, reproductions and conflicting evidence into claim-level judgments for symmetric cryptanalysis. Records open questions and their priority in a research backlog."
 metadata:
   version: "0.1"
   display-name: "Evidence Synthesis and Research Backlog"

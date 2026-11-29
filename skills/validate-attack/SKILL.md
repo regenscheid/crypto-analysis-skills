@@ -1,6 +1,6 @@
 ---
 name: validate-attack
-description: Establish whether a claimed attack actually works — state its preconditions, decide whether analysis or an implementation settles the question, then do that one, and report what the result does and does not imply at full parameters. Use when a paper, a post, or an earlier session asserts an attack and the question is whether to believe it.
+description: "Assess whether a published cryptanalytic claim follows from the stated preconditions and available evidence. Record what the analysis or computation establishes at the tested and full parameter sets."
 license: Apache-2.0
 ---
 
@@ -58,8 +58,9 @@ from knowledge import read_all
 print(read_all(project_dir=project_dir))
 ```
 
-Read the primary source when the result is already published. During a
-standardization round that source may be a forum post or an official comment.
+Read the primary source when the result is already published. For papers,
+start in the connected library. During a standardization round the primary
+source may be a forum post or an official comment.
 The round report can identify it. Record which channels a negative search
 covered. [Research retrieval guide](../investigate/reference/tools.md)
 

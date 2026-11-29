@@ -33,6 +33,10 @@ or missing locator remains explicit; it is not a reason to invent evidence.
 
 ## Operating procedure
 
+Look up papers in the connected library first, including a paper supplied by
+its ePrint number. If it is missing, consult the archive or publisher.
+[Research retrieval guide](../investigate/reference/tools.md)
+
 1. Identify the exact source version, publication date, authors, artifact URL or hash, errata, follow-up papers, code commit, and any later retraction or rebuttal.
 2. Extract the target object and result type exactly: mathematical algorithm, distinguisher, key recovery, message recovery, forgery, decoding, decryption failure, reaction attack, proof gap, or implementation defect.
 3. Reconstruct the adversary model, oracle access, data source, preprocessing, malformed-input powers, quantum model, and weak-key or parameter restrictions.

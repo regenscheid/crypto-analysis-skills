@@ -1,6 +1,6 @@
 ---
 name: investigate
-description: Conduct rigorous end-to-end cryptographic security investigations and visibly route them through the relevant cryptanalysis or formal-method skills. Use whenever asked to analyze a scheme or paper, find issues or weaknesses, search for attacks, reproduce or validate a result, audit a security claim or proof, compare parameters, or resume cryptographic research. Infer the requested task from its intent; individual words such as “new” do not by themselves select a mode.
+description: "Start or resume a cryptographic investigation in Claude Science or CScience. Identify the question, target and research mode, connect source evidence to the relevant mathematical or proof skills, and record the outcome in the project."
 ---
 
 # Investigate cryptographic security
@@ -51,10 +51,11 @@ source work, modeling, computations, and proofs. Use the dedicated reviewer for
 correctness; the main agent must supply its own judgment about whether the
 investigation went far enough and what its findings mean.
 
-## Declare the mode
+## Describe the work and choose the mode
 
-State one mode before substantive work. Infer it from the request; do not ask
-when the language already decides it.
+Tell the user what you will do in plain language. For example, “I’ll check the
+theorem against the paper and replay its proof” describes a FORMALIZE task.
+Infer the mode from the requested outcome.
 
 | Mode | Use when | Stopping rule |
 |---|---|---|
@@ -87,6 +88,9 @@ configured catalog MCP server. It supplies changing examples and citations;
 linked skills are relevant reading, not mandatory invocations.
 
 ## Establish source grounding
+
+Look in the connected paper library first, including for a paper named by
+its ePrint number. Open the pages that support the claim. [Retrieval guide](reference/tools.md)
 
 Begin a source and prior-art track before expensive computation or original
 attack development. When source normalization is part of the assignment, load the domain literature
@@ -233,7 +237,7 @@ distinction consistent in the headline and the detailed finding.
 
 Use this compact order:
 
-1. **Mode and target**
+1. **What was asked, what was done, and the target** (include the mode)
 2. **Skill trace**
 3. **Source and prior-art grounding**
 4. **Claim and attack-surface map**

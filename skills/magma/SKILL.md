@@ -1,6 +1,6 @@
 ---
 name: magma
-description: Run Magma computations on the remote SSH compute host — Gröbner bases and MQ systems, finite fields and polynomial rings, elliptic curves and isogenies, linear algebra over small fields. Use when a cryptanalytic claim needs an actual computation rather than an estimate, when a cost model needs checking at toy scale before being trusted at real scale, or when the algebra is beyond what the local Sage kernel can do.
+description: "Use the licensed Magma installation on a Claude Science SSH compute provider for exact finite-field, polynomial, elliptic-curve and linear-algebra computations. Record the backend and parameters used for each result."
 license: Apache-2.0
 ---
 

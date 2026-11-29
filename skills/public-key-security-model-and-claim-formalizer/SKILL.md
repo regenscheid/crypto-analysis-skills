@@ -1,6 +1,6 @@
 ---
 name: public-key-security-model-and-claim-formalizer
-description: "Converts informal public-key security statements into explicit PKE, KEM, signature, key-agreement, correctness, multi-user, random-oracle, and quantum games. Use whenever a document says “CCA secure,” “unforgeable,” “128-bit secure,” “post-quantum secure,” “forward secure,” or similar without a complete adversary experiment."
+description: "Formalizes public-key encryption (PKE), KEM, signature and key-agreement claims as security games. Defines the adversary experiment and advantage for notions such as CCA security, unforgeability and multi-user or quantum security."
 metadata:
   version: "0.1"
   display-name: "Public-Key Security Model and Claim Formalizer"

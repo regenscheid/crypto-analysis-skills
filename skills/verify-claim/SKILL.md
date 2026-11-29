@@ -125,7 +125,7 @@ route to what the claim rests on:
 | the claim rests on | settle it by |
 |---|---|
 | a computation someone ran | **reproduce or independently reconstruct the relevant calculation** — compare its inputs, model, and output with the published claim |
-| what a document says | Open the exact edition and record the page containing the statement. [Retrieval guide](../investigate/reference/tools.md) |
+| what a document says | For a paper, look in the connected library first. Open the exact edition and record the page containing the statement. [Retrieval guide](../investigate/reference/tools.md) |
 | a definition being met | **discharge the obligations** — the `analyze-paper` skill's `reference/` set lists them per notion |
 | an attack working | **hand it to `validate-attack`** — which decides whether analysis or code settles it |
 | a cost nobody has computed | **hand it to `derive-cost`** |

@@ -1,6 +1,6 @@
 ---
 name: workbench-knowledge
-description: Read and extend the crypto workbench's durable knowledge — what has been established and how, what was looked for and not found, and lessons worth carrying between sessions. Use at the start of any substantive work to check what is already known, and whenever an investigation settles something, fails to find something, or teaches a gotcha worth not rediscovering.
+description: "Read and update the project’s durable research record in Claude Science or CScience. Use the local idea board, shared knowledge, search gaps and lessons to resume work or record a result with its evidence."
 license: Apache-2.0
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: slide-invariant-subspace-and-symmetry-analysis
-description: "Finds exploitable self-similarity, slid pairs, invariant subspaces/partitions, fixed structures, and weak-key symmetries while checking constants and schedules. Use when: Rounds repeat or nearly repeat, constants are weak or periodic, key schedules preserve relations, affine/nonlinear subspaces may map to themselves, or the primitive has complementations, rotations, branch permutations, or other automorphisms."
+description: "Reviews self-similarity in symmetric primitives, including slid pairs, invariant subspaces, partitions and weak-key symmetries. Checks the role of repeated rounds, constants, key schedules and automorphisms."
 metadata:
   version: "0.1"
   display-name: "Slide, Invariant-Subspace, and Symmetry Analysis"

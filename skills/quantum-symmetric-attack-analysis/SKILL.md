@@ -1,6 +1,6 @@
 ---
 name: quantum-symmetric-attack-analysis
-description: "Formalizes Q1/Q2 access and evaluates Grover, collision, period-finding, and hybrid quantum attacks using concrete oracle, depth, qubit, and verification costs. Use when: A security claim invokes “quantum security,” a classical attack may be accelerated quantumly, or a construction exposes algebraic/periodic structure to quantum queries."
+description: "Reviews quantum security estimates for symmetric constructions. Distinguishes Q1 and Q2 oracle access and accounts for Grover search, collision or period-finding assumptions, circuit depth, qubits and verification cost."
 metadata:
   version: "0.1"
   display-name: "Quantum Symmetric Attack Analysis"

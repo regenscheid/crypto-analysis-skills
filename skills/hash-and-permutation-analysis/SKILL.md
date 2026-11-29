@@ -1,6 +1,6 @@
 ---
 name: hash-and-permutation-analysis
-description: "Evaluates hash functions, compression functions, XOFs, and public permutations for collision, preimage, second-preimage, distinguishing, multicollision, herding, rebound, and sponge-specific weaknesses. Use when: The target is a hash function, XOF, compression function, sponge/duplex construction, public permutation, or hash-based composition. Always distinguish the primitive/permutation property from the full construction property."
+description: "Reviews collision, preimage and distinguishing claims for hashes, XOFs, compression functions, sponges and public permutations. Identifies which property concerns the underlying primitive and which concerns the construction."
 metadata:
   version: "0.1"
   display-name: "Hash and Permutation Analysis"

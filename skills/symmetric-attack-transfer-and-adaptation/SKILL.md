@@ -1,6 +1,6 @@
 ---
 name: symmetric-attack-transfer-and-adaptation
-description: "Decomposes an attack from literature or prior agent work, maps each indispensable requirement to a new target, and develops minimally modified falsifiable adaptations. Use when: A known attack on one primitive, version, parameter set, round count, component, or adversary model might apply to another. Also use it to transfer an agent-discovered reduced or toy attack toward the real target."
+description: "Reviews whether a published symmetric cryptanalysis result applies to another primitive, version, round count or adversary model. Identifies which assumptions and parameter restrictions carry over."
 metadata:
   version: "0.1"
   display-name: "Attack Transfer and Adaptation"

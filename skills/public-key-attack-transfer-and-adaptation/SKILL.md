@@ -1,6 +1,6 @@
 ---
 name: public-key-attack-transfer-and-adaptation
-description: "Decomposes an attack from literature or prior agent work, maps every indispensable requirement to a new public-key target, and develops minimally modified falsifiable adaptations. Use for cross-version, cross-parameter, cross-family, reduced-to-full, component-to-construction, and toy-to-real transfer."
+description: "Reviews whether a published public-key cryptanalysis result applies to a different scheme, version or parameter set. Compares mathematical assumptions, adversary models and the limits of reduced-parameter evidence."
 metadata:
   version: "0.1"
   display-name: "Attack Transfer and Adaptation"

@@ -6,7 +6,8 @@
 
 ## Discover the available route
 
-For a paper, search the connected library first. Find the theorem or phrase,
+For a paper, search the connected library first, including when the request
+gives its ePrint number. Find the theorem or phrase,
 then open the physical pages carrying the statement, its hypotheses and the
 argument. Quote the inspected passage with its page and revision. A library
 summary or an abstract can help identify the work. If the library lacks it,

@@ -1,6 +1,6 @@
 ---
 name: symmetric-attack-complexity-and-success-auditor
-description: "Recomputes an attack end to end, normalizes resource units, checks success and false positives, and compares it with the correct generic baseline and security claim. Use when: Before accepting, reporting, transferring, or comparing any cryptanalytic complexity. It is especially important for papers or agent outputs that quote one exponent without a complete derivation."
+description: "Audits the reported complexity and success probability of a symmetric cryptanalysis result. Normalizes resource units, accounts for false positives and compares the claim with its generic baseline."
 metadata:
   version: "0.1"
   display-name: "Attack Complexity and Success Auditor"

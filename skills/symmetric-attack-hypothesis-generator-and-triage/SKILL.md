@@ -1,15 +1,22 @@
 ---
 name: symmetric-attack-hypothesis-generator-and-triage
-description: "Generates structurally justified, falsifiable attack hypotheses from claims, design features, literature skeletons, and reduced or toy findings, then prioritizes them by likely claim impact and information gain. Use when: A design map and claim model exist, but the project needs novel attack directions or a disciplined choice among many plausible techniques. Use it before expensive solver searches or large experiments, and again when a failed test changes the design understanding."
+description: "Formulate or review research hypotheses about a symmetric primitive or block cipher. Compare the claims and assumptions of competing conjectures, identify observations that would distinguish or refute proposed explanations, and prioritize the open questions."
 metadata:
   version: "0.1"
-  display-name: "Attack Hypothesis Generator and Triage"
+  display-name: "Symmetric Cryptanalysis Hypotheses"
   tags: "hypothesis-generation, attack-planning, triage, falsification"
   requires: "claim-adversary-matrix, design-assumption-graph, generic-baselines, attack-ledger"
   produces: "hypothesis-cards, ranked-experiment-queue, negative-knowledge-plan"
 ---
 
-# Attack Hypothesis Generator and Triage
+# Symmetric Cryptanalysis Hypotheses
+
+When reviewing supplied hypotheses, make one row per conjecture. State
+its claim, assumptions and prediction. Cite the evidence available so far
+and identify an observation that could refute one explanation while remaining
+compatible with another. If both predict the same observation, record what
+is still open. For a review or prioritization assignment, return the comparison
+and the reason for its ordering.
 
 ## Use this skill when
 

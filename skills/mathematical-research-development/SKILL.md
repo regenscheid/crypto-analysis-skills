@@ -27,6 +27,8 @@ Use supplied context and cite known ingredients. Recheck an established fact
 when its statement, assumptions, version, or reliability matters to the current
 inference. Do not restart a broad literature survey merely because work resumes.
 Read a load-bearing source before treating its exact statement as established.
+Look for a paper in the connected library first and read the pages stating
+the result and its hypotheses. [Research retrieval guide](../investigate/reference/tools.md)
 Separate using an established theorem, checking its hypotheses here, and
 re-proving it. The current inference usually needs the first two. Repeat a check
 only for a concrete uncertainty or an explicit validation objective.
@@ -70,6 +72,11 @@ If work was delegated, the main agent applies
 to its depth, omissions, connections, and significance before synthesis. Use
 the dedicated reviewer for correctness; a checked argument can still leave
 important parts of the requested mathematical development undone.
+
+Before using a delegated lemma in the next proof, read its returned statement,
+hypotheses and evidence. Send a clarification to the same child if its current
+state accepts messages. For a completed frame, cite the saved artifact version
+and identify the open premise when continuing the work. [Claude Science delegation](../investigate/reference/claude-science.md#7-delegate-plan-tracks)
 
 ## Assess what was contributed
 

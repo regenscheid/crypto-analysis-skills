@@ -1,6 +1,6 @@
 ---
 name: boomerang-and-rectangle-analysis
-description: "Builds boomerang, amplified-boomerang, and rectangle attacks with dependence-aware middle transitions and quartet-level data accounting. Use when: No single long differential is strong enough, but the cipher can be split into upper and lower regions with useful differentials whose middle interaction may form quartets."
+description: "Reviews published boomerang and rectangle results on symmetric primitives. Covers quartet probabilities, dependence across the middle transition and how the data model affects the claimed probability."
 metadata:
   version: "0.1"
   display-name: "Boomerang and Rectangle Analysis"

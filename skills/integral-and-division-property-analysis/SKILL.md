@@ -1,6 +1,6 @@
 ---
 name: integral-and-division-property-analysis
-description: "Finds and verifies integral properties using structured sets, algebraic degree, generalized and bit-based division properties, and extends them to recovery attacks. Use when: The primitive has byte/word/bit structure, controllable input sets, bounded algebraic-degree growth, or diffusion patterns that may produce balanced, constant, or otherwise predictable aggregates."
+description: "Checks integral and division-property claims for symmetric primitives. Relates balanced sums on structured input sets to algebraic degree and the assumptions behind the claimed property."
 metadata:
   version: "0.1"
   display-name: "Integral and Division-Property Analysis"

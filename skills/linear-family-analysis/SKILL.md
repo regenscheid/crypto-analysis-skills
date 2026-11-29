@@ -1,6 +1,6 @@
 ---
 name: linear-family-analysis
-description: "Analyzes linear approximations, trails, hulls, multiple/multidimensional distinguishers, and key-recovery extensions with sign and dependency accounting. Use when: The target’s Boolean or word operations exhibit biased linear relations, the diffusion layer permits low-weight masks, or literature provides useful approximations or zero-correlation structure."
+description: "Reviews linear approximations, masks, trails and hulls in symmetric cryptography. Checks the signs and dependencies that affect a claimed bias or correlation, including multiple and multidimensional linear results."
 metadata:
   version: "0.1"
   display-name: "Linear Family Analysis"

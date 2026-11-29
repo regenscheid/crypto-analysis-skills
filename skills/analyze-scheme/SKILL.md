@@ -1,6 +1,6 @@
 ---
 name: analyze-scheme
-description: Map the complete attack surface of a cryptographic scheme by fixing its claims and parameters, identifying underlying problems and added structure, checking every applicable attack family and its preconditions, recomputing costs in named models, and locating thin margins or promising deviations. Use for new or modified schemes, parameter-security claims, NIST-category checks, construction reviews, attack prioritization, or the baseline phase of an active search for weaknesses. Covers public-key, lattice, multivariate, symmetric, and hash targets.
+description: "Assess the security claims of a cryptographic scheme or parameter set, including a claimed NIST category. Connect the construction and assumptions to published results, applicable models, concrete costs and gaps in coverage."
 ---
 
 # Analyze a cryptographic scheme
@@ -79,8 +79,10 @@ special distribution, symmetry, failure behavior, and interface seam.
 ### 3. Establish baselines
 
 Search standards, primary specifications, papers, code, issue discussions, and
-competition records for the exact version and its aliases. Extract attack
-preconditions and full costs from source bodies, not abstracts or headlines.
+competition records for the exact version and its aliases. For papers, start
+with the connected library and open the relevant pages. [Retrieval guide](../investigate/reference/tools.md)
+Extract attack preconditions and full costs from source bodies, not abstracts
+or headlines.
 
 Establish generic and family-specific baselines before judging specialized
 attacks. Reuse checked baselines when the inputs, versions, and models match;

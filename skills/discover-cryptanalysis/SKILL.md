@@ -1,6 +1,6 @@
 ---
 name: discover-cryptanalysis
-description: Develop mathematical cryptanalysis questions, research proposals, and scoped results about specified cryptographic constructions, assumptions, or parameters. Use for human-directed standards research, unexplored mathematical questions, proposed extensions of known results, or continued development of a selected question. Distinguish a requested proposal from a request to carry out the mathematical work.
+description: "Develop mathematical research questions, proposals and scoped results for cryptographic constructions, assumptions or parameters. Use for an assigned research direction or an extension of a known result."
 ---
 
 # Develop mathematical cryptanalysis
@@ -28,7 +28,9 @@ Use the user's specified objects and existing host context.
 
 Identify the closest known ingredients and the unresolved inference. Use the
 catalog and primary literature for examples, definitions, and the limits of prior
-results. Follow [catalog use](../investigate/reference/catalog-use.md) and
+results. Look up papers in the connected library first and read the pages
+supporting each ingredient. [Research retrieval guide](../investigate/reference/tools.md)
+Follow [catalog use](../investigate/reference/catalog-use.md) and
 [paper use and verification](../investigate/reference/paper-use-and-verification.md).
 An adequately sourced result can be used without independently auditing its paper.
 Check its hypotheses here and keep any uncertainty in dependent conclusions.

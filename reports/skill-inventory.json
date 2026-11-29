@@ -1,8 +1,8 @@
 {
-  "description_words": 4898,
+  "description_words": 3990,
   "errors": 0,
   "schema_version": 1,
-  "skill_body_lines": 13616,
+  "skill_body_lines": 13714,
   "skill_count": 162,
   "skills": [
     {
@@ -14,32 +14,32 @@
       "name": "aeneas-charon-rust-to-lean"
     },
     {
-      "description": "Models symmetric primitives as equations or exact constraints, evaluates solver/cube attacks, and separates concrete solver success from scalable cryptanalytic claims. Use when: The target has low-degree Boolean structure, sparse equations, exploitable initialization, controllable public variables, or a solver may recover key/state or certify structural properties.",
-      "description_words": 45,
+      "description": "Reviews algebraic, SAT, SMT, constraint-programming and cube models of symmetric primitives. Checks how equations represent the primitive, which variables are public and what a bounded solver result establishes.",
+      "description_words": 28,
       "domain": "symmetric",
       "lines": 62,
       "missing_relative_links": [],
       "name": "algebraic-sat-smt-cp-and-cube-analysis"
     },
     {
-      "description": "Work out whether a paper proves what it claims \u2014 separate the informal claim from the theorem, name the notion and the model, run the mismatch checklist, carry the reduction's loss into the concrete parameters, and say which claims are worth settling. Use when asked to audit whether a paper or security argument supports its claims. Reading or applying a published result alone does not assign this audit.",
-      "description_words": 68,
+      "description": "Audit whether a cryptography paper proves its stated claim. Compare the informal claim with the theorem, security notion, model and reduction loss at concrete parameters. Use when assessing the paper\u2019s correctness is the assignment.",
+      "description_words": 34,
       "domain": "core",
       "lines": 189,
       "missing_relative_links": [],
       "name": "analyze-paper"
     },
     {
-      "description": "Map the complete attack surface of a cryptographic scheme by fixing its claims and parameters, identifying underlying problems and added structure, checking every applicable attack family and its preconditions, recomputing costs in named models, and locating thin margins or promising deviations. Use for new or modified schemes, parameter-security claims, NIST-category checks, construction reviews, attack prioritization, or the baseline phase of an active search for weaknesses. Covers public-key, lattice, multivariate, symmetric, and hash targets.",
-      "description_words": 73,
+      "description": "Assess the security claims of a cryptographic scheme or parameter set, including a claimed NIST category. Connect the construction and assumptions to published results, applicable models, concrete costs and gaps in coverage.",
+      "description_words": 32,
       "domain": "core",
-      "lines": 149,
+      "lines": 151,
       "missing_relative_links": [],
       "name": "analyze-scheme"
     },
     {
-      "description": "Analyzes addition\u2013rotation\u2013XOR designs with exact carry-aware differential models, rotational/RX properties, constants, key schedules, and hybrid attacks. Use when: The target is dominated by modular addition/subtraction, rotation, and XOR, or when XOR-only trail models fail to capture carries and rotational structure.",
-      "description_words": 40,
+      "description": "Reviews differential, rotational and RX results for addition-rotation-XOR (ARX) designs. Covers carry dependencies, modular addition, round constants and key schedules.",
+      "description_words": 20,
       "domain": "symmetric",
       "lines": 62,
       "missing_relative_links": [],
@@ -54,8 +54,8 @@
       "name": "automated-algebra-and-search-model-builder"
     },
     {
-      "description": "Selects, constructs, validates, and audits exact or relaxed automated models for symmetric-cryptanalysis searches. Use when: Searching differential/linear trails, integral/division properties, impossible transitions, ARX characteristics, boomerang components, algebraic solutions, meet-in-the-middle cuts, or other combinatorial structures with a solver or custom search.",
-      "description_words": 40,
+      "description": "Audits exact or relaxed models of symmetric primitives used in solver searches. Checks a differential or linear trail model, its constraints, objective, and the correspondence between a reported solution and the original primitive.",
+      "description_words": 33,
       "domain": "symmetric",
       "lines": 63,
       "missing_relative_links": [],
@@ -70,8 +70,8 @@
       "name": "bitvector-equivalence-and-sat-lowering"
     },
     {
-      "description": "Builds boomerang, amplified-boomerang, and rectangle attacks with dependence-aware middle transitions and quartet-level data accounting. Use when: No single long differential is strong enough, but the cipher can be split into upper and lower regions with useful differentials whose middle interaction may form quartets.",
-      "description_words": 43,
+      "description": "Reviews published boomerang and rectangle results on symmetric primitives. Covers quartet probabilities, dependence across the middle transition and how the data model affects the claimed probability.",
+      "description_words": 26,
       "domain": "symmetric",
       "lines": 60,
       "missing_relative_links": [],
@@ -169,7 +169,7 @@
       "description": "Review a supplied cryptographic analysis for cost-model, precondition, security-notion, parameter-provenance, and citation defects. Use for an assigned analysis review; merely citing or applying a paper does not require a fresh citation or paper audit.",
       "description_words": 34,
       "domain": "core",
-      "lines": 222,
+      "lines": 223,
       "missing_relative_links": [],
       "name": "crypto-review"
     },
@@ -214,24 +214,24 @@
       "name": "decryption-failure-and-reaction-analysis"
     },
     {
-      "description": "Produce a concrete cost for a target nothing has costed yet \u2014 search what is already known, find and read a reduction to a problem that IS costed, instantiate it with real parameters, verify at toy scale, and write the result back as an entry or a gap. Use when an attack's structure is understood but its cost cannot be obtained.",
-      "description_words": 61,
+      "description": "Derive a concrete cryptanalytic cost from a published reduction when the paper gives no instantiated estimate. Identify the cost model, substitute the scheme parameters, check units and record the derivation or missing evidence.",
+      "description_words": 33,
       "domain": "core",
-      "lines": 223,
+      "lines": 224,
       "missing_relative_links": [],
       "name": "derive-cost"
     },
     {
-      "description": "Finds, evaluates, clusters, validates, and extends XOR, modular, truncated, higher-order, and mixed-domain differential properties. Use when: The target has nonuniform propagation of differences through nonlinear operations, slow diffusion, controllable input structures, useful truncated patterns, or a published differential that may transfer.",
-      "description_words": 41,
+      "description": "Reviews XOR, modular, truncated, higher-order and mixed differential properties of symmetric primitives. Distinguishes individual characteristics from aggregate differential probabilities and checks diffusion assumptions.",
+      "description_words": 23,
       "domain": "symmetric",
       "lines": 63,
       "missing_relative_links": [],
       "name": "differential-family-analysis"
     },
     {
-      "description": "Constructs and validates differential-linear distinguishers and recovery attacks without assuming unjustified independence at the middle connection. Use when: A target admits a relatively likely differential over an early region and a useful linear approximation over a later region, or when the middle connection has exploitable nonlinear dependence.",
-      "description_words": 47,
+      "description": "Reviews differential-linear results for symmetric primitives. Checks how an early differential and a later linear approximation combine, with particular attention to dependence at the middle connection.",
+      "description_words": 26,
       "domain": "symmetric",
       "lines": 61,
       "missing_relative_links": [],
@@ -246,16 +246,16 @@
       "name": "digital-signature-forgery-and-malleability-analysis"
     },
     {
-      "description": "Develop mathematical cryptanalysis questions, research proposals, and scoped results about specified cryptographic constructions, assumptions, or parameters. Use for human-directed standards research, unexplored mathematical questions, proposed extensions of known results, or continued development of a selected question. Distinguish a requested proposal from a request to carry out the mathematical work.",
-      "description_words": 49,
+      "description": "Develop mathematical research questions, proposals and scoped results for cryptographic constructions, assumptions or parameters. Use for an assigned research direction or an extension of a known result.",
+      "description_words": 27,
       "domain": "core",
-      "lines": 157,
+      "lines": 159,
       "missing_relative_links": [],
       "name": "discover-cryptanalysis"
     },
     {
-      "description": "Attempts to extend a structural property or distinguisher into a key/state-recovery attack with explicit round boundaries, filtering, ranking, false positives, and verification. Use when: A differential, linear, integral, zero-correlation, impossible, boomerang, algebraic, or other property exists but the security claim concerns key/state recovery or full-round use.",
-      "description_words": 46,
+      "description": "Audits the relationship between a published symmetric distinguisher and a key- or state-recovery claim. Checks round coverage, assumptions, success probability, false positives and cost for each claim.",
+      "description_words": 27,
       "domain": "symmetric",
       "lines": 63,
       "missing_relative_links": [],
@@ -369,7 +369,7 @@
       "description": "Chooses whether formalization is worthwhile and, when it is, routes the task to an appropriate proof, certificate, implementation, protocol, or witness workflow without imposing formal methods on ordinary cryptanalysis.",
       "description_words": 29,
       "domain": "formal",
-      "lines": 96,
+      "lines": 103,
       "missing_relative_links": [],
       "name": "formal-methods-router"
     },
@@ -406,8 +406,8 @@
       "name": "generic-baseline-and-security-level-calculator"
     },
     {
-      "description": "Computes exact generic and exhaustive-attack baselines for the formalized model so specialized attacks are compared against the correct target. Use when: Before calling an attack non-generic, faster than brute force, practical, or security-reducing. Re-run it when the model, number of users, data allowance, nonce behavior, tag length, or quantum access changes.",
-      "description_words": 51,
+      "description": "Computes generic and exhaustive-search baselines for symmetric security claims at stated data, time and success levels. For public-key baselines use generic-baseline-and-security-level-calculator.",
+      "description_words": 21,
       "domain": "symmetric",
       "lines": 69,
       "missing_relative_links": [],
@@ -438,8 +438,8 @@
       "name": "hardware-circuit-and-hdl-equivalence-verification"
     },
     {
-      "description": "Evaluates hash functions, compression functions, XOFs, and public permutations for collision, preimage, second-preimage, distinguishing, multicollision, herding, rebound, and sponge-specific weaknesses. Use when: The target is a hash function, XOF, compression function, sponge/duplex construction, public permutation, or hash-based composition. Always distinguish the primitive/permutation property from the full construction property.",
-      "description_words": 48,
+      "description": "Reviews collision, preimage and distinguishing claims for hashes, XOFs, compression functions, sponges and public permutations. Identifies which property concerns the underlying primitive and which concerns the construction.",
+      "description_words": 27,
       "domain": "symmetric",
       "lines": 67,
       "missing_relative_links": [],
@@ -510,8 +510,8 @@
       "name": "implementation-refinement-and-equivalence"
     },
     {
-      "description": "Constructs exact miss-in-the-middle impossible differentials and zero-correlation linear properties, then evaluates elimination and statistical recovery attacks. Use when: Forward and backward propagation sets may contradict, deterministic diffusion creates unreachable transitions, or a linear hull may have provably zero correlation over a key class.",
-      "description_words": 43,
+      "description": "Reviews impossible differentials and zero-correlation linear properties of symmetric primitives. Distinguishes a contradiction in difference propagation from an exactly zero correlation over a linear hull.",
+      "description_words": 25,
       "domain": "symmetric",
       "lines": 62,
       "missing_relative_links": [],
@@ -534,8 +534,8 @@
       "name": "integer-factorization-and-rsa-analysis"
     },
     {
-      "description": "Finds and verifies integral properties using structured sets, algebraic degree, generalized and bit-based division properties, and extends them to recovery attacks. Use when: The primitive has byte/word/bit structure, controllable input sets, bounded algebraic-degree growth, or diffusion patterns that may produce balanced, constant, or otherwise predictable aggregates.",
-      "description_words": 46,
+      "description": "Checks integral and division-property claims for symmetric primitives. Relates balanced sums on structured input sets to algebraic degree and the assumptions behind the claimed property.",
+      "description_words": 25,
       "domain": "symmetric",
       "lines": 63,
       "missing_relative_links": [],
@@ -550,10 +550,10 @@
       "name": "interactive-proof-state-operation"
     },
     {
-      "description": "Conduct rigorous end-to-end cryptographic security investigations and visibly route them through the relevant cryptanalysis or formal-method skills. Use whenever asked to analyze a scheme or paper, find issues or weaknesses, search for attacks, reproduce or validate a result, audit a security claim or proof, compare parameters, or resume cryptographic research. Infer the requested task from its intent; individual words such as \u201cnew\u201d do not by themselves select a mode.",
-      "description_words": 69,
+      "description": "Start or resume a cryptographic investigation in Claude Science or CScience. Identify the question, target and research mode, connect source evidence to the relevant mathematical or proof skills, and record the outcome in the project.",
+      "description_words": 35,
       "domain": "core",
-      "lines": 246,
+      "lines": 250,
       "missing_relative_links": [],
       "name": "investigate"
     },
@@ -646,10 +646,10 @@
       "name": "lean-agent-integration-pantograph-leandojo"
     },
     {
-      "description": "Formalizes fixed-width arithmetic, bit operations, carries, rotations, shifts, masks, endianness, and modular machine semantics in Lean, with decision procedures for bounded obligations.",
-      "description_words": 22,
+      "description": "Prove in Lean that optimized bit-vector expressions implement a fixed-width word specification. Check arithmetic, shifts, rotations and masks for equivalence under explicit overflow, carry and byte-order rules.",
+      "description_words": 27,
       "domain": "formal",
-      "lines": 89,
+      "lines": 93,
       "missing_relative_links": [],
       "name": "lean-bitvectors-and-word-arithmetic"
     },
@@ -702,16 +702,16 @@
       "name": "lean-project-reproducibility-and-supply-chain"
     },
     {
-      "description": "Analyzes linear approximations, trails, hulls, multiple/multidimensional distinguishers, and key-recovery extensions with sign and dependency accounting. Use when: The target\u2019s Boolean or word operations exhibit biased linear relations, the diffusion layer permits low-weight masks, or literature provides useful approximations or zero-correlation structure.",
-      "description_words": 41,
+      "description": "Reviews linear approximations, masks, trails and hulls in symmetric cryptography. Checks the signs and dependencies that affect a claimed bias or correlation, including multiple and multidimensional linear results.",
+      "description_words": 28,
       "domain": "symmetric",
       "lines": 62,
       "missing_relative_links": [],
       "name": "linear-family-analysis"
     },
     {
-      "description": "Run Magma computations on the remote SSH compute host \u2014 Gr\u00f6bner bases and MQ systems, finite fields and polynomial rings, elliptic curves and isogenies, linear algebra over small fields. Use when a cryptanalytic claim needs an actual computation rather than an estimate, when a cost model needs checking at toy scale before being trusted at real scale, or when the algebra is beyond what the local Sage kernel can do.",
-      "description_words": 70,
+      "description": "Use the licensed Magma installation on a Claude Science SSH compute provider for exact finite-field, polynomial, elliptic-curve and linear-algebra computations. Record the backend and parameters used for each result.",
+      "description_words": 29,
       "domain": "core",
       "lines": 322,
       "missing_relative_links": [],
@@ -721,21 +721,21 @@
       "description": "Develop an explicitly stated mathematical question into definitions, lemmas, derivations, counterexamples, or scoped partial results. Use for a stated mathematical problem, proof exploration, an incomplete argument, or extended derivation work. Formal proof assistants are optional.",
       "description_words": 35,
       "domain": "core",
-      "lines": 95,
+      "lines": 102,
       "missing_relative_links": [],
       "name": "mathematical-research-development"
     },
     {
-      "description": "Designs and audits state-matching attacks using cuts, partial computation, splice-and-cut, initial structures, dissection, and biclique techniques. Use when: The target can be decomposed into forward and backward computations with partially independent key/state variables, has a narrow internal cut, repeated/expandable subcomputations, or enough degrees of freedom for biclique/initial-structure methods.",
-      "description_words": 48,
+      "description": "Reviews published meet-in-the-middle, dissection and biclique results on symmetric primitives. Checks the independence assumptions, matching probabilities and resource accounting behind the reported complexity.",
+      "description_words": 23,
       "domain": "symmetric",
       "lines": 60,
       "missing_relative_links": [],
       "name": "mitm-dissection-and-biclique-analysis"
     },
     {
-      "description": "Analyzes symmetric constructions and interfaces for privacy, authenticity, nonce behavior, tag bounds, domain separation, multi-user effects, and misuse resistance. Use when: The target composes a block cipher, tweakable cipher, stream cipher, hash, or permutation into encryption, authentication, key wrap, storage, record protection, or AEAD. This skill emphasizes game/interface analysis and generic/algebraic attacks rather than only reduced-round primitive attacks.",
-      "description_words": 58,
+      "description": "Reviews symmetric modes, MACs, key wrap and AEAD constructions for privacy and authenticity. Covers nonce reuse and misuse, tag length, domain separation, multi-user effects and the assumed primitive.",
+      "description_words": 28,
       "domain": "symmetric",
       "lines": 67,
       "missing_relative_links": [],
@@ -846,8 +846,8 @@
       "name": "premise-retrieval-and-lemma-search"
     },
     {
-      "description": "Builds an exact structural and assumption map of a symmetric primitive or construction to expose attack-relevant dependencies and boundaries. Use when: Before selecting attack techniques, transferring a published attack, or encoding a search model. It prevents analysis of an idealized cipher that differs from the specified or implemented object.",
-      "description_words": 49,
+      "description": "Maps the components, data flow and assumptions of a symmetric primitive or construction. Records round functions, state, key schedules, constants and interfaces. The public-key counterpart is scheme-structure-and-assumption-mapper.",
+      "description_words": 27,
       "domain": "symmetric",
       "lines": 65,
       "missing_relative_links": [],
@@ -918,18 +918,18 @@
       "name": "public-key-attack-hypothesis-generator-and-triage"
     },
     {
-      "description": "Decomposes an attack from literature or prior agent work, maps every indispensable requirement to a new public-key target, and develops minimally modified falsifiable adaptations. Use for cross-version, cross-parameter, cross-family, reduced-to-full, component-to-construction, and toy-to-real transfer.",
-      "description_words": 34,
+      "description": "Reviews whether a published public-key cryptanalysis result applies to a different scheme, version or parameter set. Compares mathematical assumptions, adversary models and the limits of reduced-parameter evidence.",
+      "description_words": 27,
       "domain": "public-key",
       "lines": 69,
       "missing_relative_links": [],
       "name": "public-key-attack-transfer-and-adaptation"
     },
     {
-      "description": "Routes a public-key cryptanalysis project through security-model, construction-level, hard-problem, implementation-interface, proof, cost, transfer, and reproduction skills while maintaining one shared evidence state. Use when starting or resuming an evaluation of a signature, KEM, public-key encryption scheme, key-agreement mechanism, or hybrid construction.",
-      "description_words": 41,
+      "description": "Organizes a security assessment of a public-key signature, KEM, PKE, key agreement or hybrid. Connects the scheme\u2019s claims to its security model, assumptions, implementation evidence, published proofs and cost estimates.",
+      "description_words": 30,
       "domain": "public-key",
-      "lines": 79,
+      "lines": 97,
       "missing_relative_links": [],
       "name": "public-key-cryptanalysis-orchestrator"
     },
@@ -945,7 +945,7 @@
       "description": "Converts papers, reports, code, specifications, issue discussions, or prior-agent findings into normalized public-key attack records with exact provenance, models, requirements, costs, and validation status.",
       "description_words": 24,
       "domain": "public-key",
-      "lines": 75,
+      "lines": 79,
       "missing_relative_links": [],
       "name": "public-key-literature-attack-extractor"
     },
@@ -958,18 +958,18 @@
       "name": "public-key-reproduction-and-falsification-planner"
     },
     {
-      "description": "Converts informal public-key security statements into explicit PKE, KEM, signature, key-agreement, correctness, multi-user, random-oracle, and quantum games. Use whenever a document says \u201cCCA secure,\u201d \u201cunforgeable,\u201d \u201c128-bit secure,\u201d \u201cpost-quantum secure,\u201d \u201cforward secure,\u201d or similar without a complete adversary experiment.",
-      "description_words": 38,
+      "description": "Formalizes public-key encryption (PKE), KEM, signature and key-agreement claims as security games. Defines the adversary experiment and advantage for notions such as CCA security, unforgeability and multi-user or quantum security.",
+      "description_words": 30,
       "domain": "public-key",
       "lines": 65,
       "missing_relative_links": [],
       "name": "public-key-security-model-and-claim-formalizer"
     },
     {
-      "description": "Models quantum adversary access, quantum random oracles, measurement/reprogramming losses, and post-quantum reductions without silently reusing classical ROM reasoning.",
-      "description_words": 18,
+      "description": "Model the quantum random oracle (QROM) in a post-quantum security proof. For a KEM or signature transform, audit each game hop for superposition queries, measurement, oracle reprogramming and the resulting concrete reduction loss.",
+      "description_words": 33,
       "domain": "formal",
-      "lines": 93,
+      "lines": 97,
       "missing_relative_links": [],
       "name": "qrom-and-post-quantum-proof-modeling"
     },
@@ -990,8 +990,8 @@
       "name": "quantum-public-key-attack-analysis"
     },
     {
-      "description": "Formalizes Q1/Q2 access and evaluates Grover, collision, period-finding, and hybrid quantum attacks using concrete oracle, depth, qubit, and verification costs. Use when: A security claim invokes \u201cquantum security,\u201d a classical attack may be accelerated quantumly, or a construction exposes algebraic/periodic structure to quantum queries.",
-      "description_words": 44,
+      "description": "Reviews quantum security estimates for symmetric constructions. Distinguishes Q1 and Q2 oracle access and accounts for Grover search, collision or period-finding assumptions, circuit depth, qubits and verification cost.",
+      "description_words": 28,
       "domain": "symmetric",
       "lines": 61,
       "missing_relative_links": [],
@@ -1006,8 +1006,8 @@
       "name": "rank-metric-code-analysis"
     },
     {
-      "description": "Constructs inbound\u2013outbound attacks on wide permutations and hash-like designs, with explicit degrees of freedom, nonlinear matching, and outbound probabilities. Use when: A wide-trail permutation or compression function has a dense nonlinear middle region that can be solved using internal degrees of freedom, surrounded by probabilistic differential propagation.",
-      "description_words": 47,
+      "description": "Reviews inbound-outbound rebound results for hash functions and wide permutations. Checks the middle transition, degrees of freedom and outbound probabilities that support the published claim.",
+      "description_words": 25,
       "domain": "symmetric",
       "lines": 61,
       "missing_relative_links": [],
@@ -1030,8 +1030,8 @@
       "name": "reflective-decision-procedure-design"
     },
     {
-      "description": "Formalizes realistic key/tweak relations, propagates them through schedules, and evaluates related-key/tweakey differentials, symmetries, and recovery attacks. Use when: The key/tweak schedule has low diffusion, linear recurrences, repeated subkeys, symmetries, or a literature attack assumes chosen related keys or tweaks. Also use it to determine whether such a model is meaningful for the intended interface.",
-      "description_words": 54,
+      "description": "Formalizes related-key and tweakey models of symmetric primitives. Distinguishes related secret keys from a public tweak, and checks which relations the key schedule and the stated interface support.",
+      "description_words": 28,
       "domain": "symmetric",
       "lines": 62,
       "missing_relative_links": [],
@@ -1070,16 +1070,16 @@
       "name": "scheme-structure-and-assumption-mapper"
     },
     {
-      "description": "Converts informal symmetric-cryptography security statements into explicit games, adversary powers, success events, resources, assumptions, and non-goals. Use when: A specification, paper, review, or discussion says a primitive or construction is \u201csecure,\u201d \u201c128-bit secure,\u201d \u201cindistinguishable,\u201d \u201cauthenticated,\u201d \u201cmisuse-resistant,\u201d or \u201cresistant to attack\u201d without an exact game and resource statement. Run it before evaluating attacks or comparing complexities.",
-      "description_words": 55,
+      "description": "Defines a symmetric cryptography claim as a security game with explicit adversary access, success events and resource bounds. For PKE, KEM or signature games use public-key-security-model-and-claim-formalizer.",
+      "description_words": 26,
       "domain": "symmetric",
       "lines": 77,
       "missing_relative_links": [],
       "name": "security-model-and-claim-formalizer"
     },
     {
-      "description": "Audits security games, reductions, simulations, bad-event bounds, concrete constants, model restrictions, and ideal-to-real instantiation for symmetric constructions. Use when: A security claim is justified by a theorem, game-hopping proof, reduction, idealized primitive model, or concrete advantage table. This skill checks what the result actually establishes and whether the bound survives concrete instantiation and operational use.",
-      "description_words": 55,
+      "description": "Audits security proofs for symmetric constructions, including games, reductions, bad-event bounds, concrete constants and idealized models. Checks the assumptions needed to instantiate the claimed advantage.",
+      "description_words": 25,
       "domain": "symmetric",
       "lines": 70,
       "missing_relative_links": [],
@@ -1110,8 +1110,8 @@
       "name": "sidh-sike-active-and-structural-attack-analysis"
     },
     {
-      "description": "Finds exploitable self-similarity, slid pairs, invariant subspaces/partitions, fixed structures, and weak-key symmetries while checking constants and schedules. Use when: Rounds repeat or nearly repeat, constants are weak or periodic, key schedules preserve relations, affine/nonlinear subspaces may map to themselves, or the primitive has complementations, rotations, branch permutations, or other automorphisms.",
-      "description_words": 50,
+      "description": "Reviews self-similarity in symmetric primitives, including slid pairs, invariant subspaces, partitions and weak-key symmetries. Checks the role of repeated rounds, constants, key schedules and automorphisms.",
+      "description_words": 25,
       "domain": "symmetric",
       "lines": 62,
       "missing_relative_links": [],
@@ -1126,10 +1126,10 @@
       "name": "smt-proof-production-and-reconstruction"
     },
     {
-      "description": "Adversarially checks that a formal specification matches the intended cryptographic object and that accepted theorems are not vacuous, circular, self-referential, or scoped away from the attack surface.",
-      "description_words": 27,
+      "description": "Check a formal specification for vacuity or circular reasoning. Does the theorem hold vacuously because no input satisfies its preconditions? In a correctness proof, check if the reference is an alias for the program under test or calls it. Compare the definitions with the written requirements.",
+      "description_words": 46,
       "domain": "formal",
-      "lines": 88,
+      "lines": 102,
       "missing_relative_links": [],
       "name": "specification-validation-and-vacuity-audit"
     },
@@ -1142,8 +1142,8 @@
       "name": "squirrel-computational-and-pq-protocol-proof"
     },
     {
-      "description": "Analyzes initialization and keystream generation using correlation, algebraic/cube, guess-and-determine, state recovery, resynchronization, and time-memory-data attacks. Use when: The target generates keystream or a stateful output from a key and IV/nonce, including synchronous stream ciphers, LFSR/NLFSR constructions, filter/combiner generators, ARX state machines, or stream-like modes.",
-      "description_words": 44,
+      "description": "Reviews stream ciphers, initialization and keystream generation from a key and IV. Covers LFSR and NLFSR state models, correlation, algebraic properties, resynchronization and reported time-memory-data tradeoffs.",
+      "description_words": 26,
       "domain": "symmetric",
       "lines": 63,
       "missing_relative_links": [],
@@ -1174,56 +1174,56 @@
       "name": "symcrypt-verified-crypto-workflow"
     },
     {
-      "description": "Recomputes an attack end to end, normalizes resource units, checks success and false positives, and compares it with the correct generic baseline and security claim. Use when: Before accepting, reporting, transferring, or comparing any cryptanalytic complexity. It is especially important for papers or agent outputs that quote one exponent without a complete derivation.",
-      "description_words": 53,
+      "description": "Audits the reported complexity and success probability of a symmetric cryptanalysis result. Normalizes resource units, accounts for false positives and compares the claim with its generic baseline.",
+      "description_words": 27,
       "domain": "symmetric",
       "lines": 76,
       "missing_relative_links": [],
       "name": "symmetric-attack-complexity-and-success-auditor"
     },
     {
-      "description": "Generates structurally justified, falsifiable attack hypotheses from claims, design features, literature skeletons, and reduced or toy findings, then prioritizes them by likely claim impact and information gain. Use when: A design map and claim model exist, but the project needs novel attack directions or a disciplined choice among many plausible techniques. Use it before expensive solver searches or large experiments, and again when a failed test changes the design understanding.",
-      "description_words": 70,
+      "description": "Formulate or review research hypotheses about a symmetric primitive or block cipher. Compare the claims and assumptions of competing conjectures, identify observations that would distinguish or refute proposed explanations, and prioritize the open questions.",
+      "description_words": 34,
       "domain": "symmetric",
-      "lines": 80,
+      "lines": 87,
       "missing_relative_links": [],
       "name": "symmetric-attack-hypothesis-generator-and-triage"
     },
     {
-      "description": "Decomposes an attack from literature or prior agent work, maps each indispensable requirement to a new target, and develops minimally modified falsifiable adaptations. Use when: A known attack on one primitive, version, parameter set, round count, component, or adversary model might apply to another. Also use it to transfer an agent-discovered reduced or toy attack toward the real target.",
-      "description_words": 59,
+      "description": "Reviews whether a published symmetric cryptanalysis result applies to another primitive, version, round count or adversary model. Identifies which assumptions and parameter restrictions carry over.",
+      "description_words": 25,
       "domain": "symmetric",
       "lines": 72,
       "missing_relative_links": [],
       "name": "symmetric-attack-transfer-and-adaptation"
     },
     {
-      "description": "Coordinates a research-grade symmetric-cryptanalysis evaluation, selects specialist skills, and maintains a shared claim/evidence state. Use when: The task asks for an evaluation of a symmetric primitive, mode, construction, proposal, paper, attack claim, or implementation and requires more than one analytical technique. Use it at the beginning of a project and again whenever the target, model, or evidence changes materially.",
-      "description_words": 59,
+      "description": "Organizes a security assessment of a symmetric primitive, mode, construction or implementation. Connects the claim and security model with specialist literature, proof obligations, measurements and unresolved questions.",
+      "description_words": 27,
       "domain": "symmetric",
-      "lines": 103,
+      "lines": 121,
       "missing_relative_links": [],
       "name": "symmetric-cryptanalysis-orchestrator"
     },
     {
-      "description": "Converts attack records, proofs, reproductions, failures, and disagreements into claim-level judgments and a prioritized falsifiable research agenda. Use when: Enough evidence exists to update a review, recommendation, standards comment, research plan, or team knowledge base. It should be the only skill that writes final claim-level conclusions.",
-      "description_words": 46,
+      "description": "Synthesizes proofs, published results, reproductions and conflicting evidence into claim-level judgments for symmetric cryptanalysis. Records open questions and their priority in a research backlog.",
+      "description_words": 24,
       "domain": "symmetric",
       "lines": 95,
       "missing_relative_links": [],
       "name": "symmetric-evidence-synthesis-and-research-backlog"
     },
     {
-      "description": "Extracts a published or discovered symmetric-cryptanalysis result into a normalized, source-grounded attack record suitable for reproduction and transfer. Use when: Reading a paper, preprint, thesis, standards comment, issue, code artifact, talk, or internal agent report that claims a cryptanalytic property or attack. Run it before attempting to adapt the result.",
-      "description_words": 50,
+      "description": "Extracts a source-grounded record of a published symmetric cryptanalysis result. Captures its claim, source locations, scope, assumptions and reported costs for later review.",
+      "description_words": 23,
       "domain": "symmetric",
-      "lines": 81,
+      "lines": 85,
       "missing_relative_links": [],
       "name": "symmetric-literature-attack-extractor"
     },
     {
-      "description": "Designs decisive, controlled, reproducible tests of symmetric-cryptanalysis claims, from exhaustive toy checks through full experiments and solver certificates. Use when: A claim depends on computation, simulation, solver output, undocumented code, probabilistic evidence, or an attack transfer. Use it to turn \u201ctry this\u201d into a smallest decisive and independently repeatable test.",
-      "description_words": 50,
+      "description": "Reviews how a computational claim in symmetric cryptanalysis can be checked independently. Defines the hypothesis, controls, scope and interpretation of toy examples, simulations and solver certificates.",
+      "description_words": 26,
       "domain": "symmetric",
       "lines": 76,
       "missing_relative_links": [],
@@ -1262,10 +1262,10 @@
       "name": "uov-oil-and-vinegar-analysis"
     },
     {
-      "description": "Establish whether a claimed attack actually works \u2014 state its preconditions, decide whether analysis or an implementation settles the question, then do that one, and report what the result does and does not imply at full parameters. Use when a paper, a post, or an earlier session asserts an attack and the question is whether to believe it.",
-      "description_words": 58,
+      "description": "Assess whether a published cryptanalytic claim follows from the stated preconditions and available evidence. Record what the analysis or computation establishes at the tested and full parameter sets.",
+      "description_words": 28,
       "domain": "core",
-      "lines": 240,
+      "lines": 241,
       "missing_relative_links": [],
       "name": "validate-attack"
     },
@@ -1294,8 +1294,8 @@
       "name": "vole-in-the-head-and-proof-derived-signature-analysis"
     },
     {
-      "description": "Read and extend the crypto workbench's durable knowledge \u2014 what has been established and how, what was looked for and not found, and lessons worth carrying between sessions. Use at the start of any substantive work to check what is already known, and whenever an investigation settles something, fails to find something, or teaches a gotcha worth not rediscovering.",
-      "description_words": 59,
+      "description": "Read and update the project\u2019s durable research record in Claude Science or CScience. Use the local idea board, shared knowledge, search gaps and lessons to resume work or record a result with its evidence.",
+      "description_words": 34,
       "domain": "core",
       "lines": 257,
       "missing_relative_links": [],

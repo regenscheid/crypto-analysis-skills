@@ -42,8 +42,9 @@ Use compatible prior inspection with identifiable provenance when the statement,
 revision, and scope match. Reopen the affected source for a changed dependency,
 conflicting evidence, suspected attribution error, or an explicit fresh audit.
 Follow [paper use and verification](../investigate/reference/paper-use-and-verification.md).
-For a fresh attribution check, resolve the paper or standard and open the page
-that states the result. [Research retrieval guide](../investigate/reference/tools.md)
+For a fresh attribution check, look up the paper in the connected library
+first, or resolve the exact edition of a standard. Open the page that states
+the result. [Research retrieval guide](../investigate/reference/tools.md)
 
 - **Does the reference resolve?** Inspect the returned record. A failed lookup
   leaves the reference unresolved through that route; it does not establish

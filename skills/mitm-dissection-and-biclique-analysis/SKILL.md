@@ -1,6 +1,6 @@
 ---
 name: mitm-dissection-and-biclique-analysis
-description: "Designs and audits state-matching attacks using cuts, partial computation, splice-and-cut, initial structures, dissection, and biclique techniques. Use when: The target can be decomposed into forward and backward computations with partially independent key/state variables, has a narrow internal cut, repeated/expandable subcomputations, or enough degrees of freedom for biclique/initial-structure methods."
+description: "Reviews published meet-in-the-middle, dissection and biclique results on symmetric primitives. Checks the independence assumptions, matching probabilities and resource accounting behind the reported complexity."
 metadata:
   version: "0.1"
   display-name: "Meet-in-the-Middle, Dissection, and Biclique Analysis"

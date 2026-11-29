@@ -1,6 +1,6 @@
 ---
 name: derive-cost
-description: Produce a concrete cost for a target nothing has costed yet — search what is already known, find and read a reduction to a problem that IS costed, instantiate it with real parameters, verify at toy scale, and write the result back as an entry or a gap. Use when an attack's structure is understood but its cost cannot be obtained.
+description: "Derive a concrete cryptanalytic cost from a published reduction when the paper gives no instantiated estimate. Identify the cost model, substitute the scheme parameters, check units and record the derivation or missing evidence."
 license: Apache-2.0
 ---
 
@@ -70,9 +70,10 @@ If the KB answers your question, you are done. Say so and stop.
 
 ## 2. Find the reduction, and read it — do not recall it
 
-Find the reduction in the library or ePrint, then open the theorem and the
-page defining its cost model. Record the revision and page used for each
-load-bearing input. [Research retrieval guide](../investigate/reference/tools.md)
+Look for the reduction in the connected paper library first. If it is missing,
+try ePrint or the publisher. Open the theorem and the page defining its cost
+model. Record the revision and page used for each load-bearing input.
+[Research retrieval guide](../investigate/reference/tools.md)
 
 A reduction remembered rather than read is the failure this whole workbench is
 built against, and abstracts are enough to *identify* a reduction but rarely

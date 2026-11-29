@@ -1,6 +1,6 @@
 ---
 name: automated-search-model-builder
-description: "Selects, constructs, validates, and audits exact or relaxed automated models for symmetric-cryptanalysis searches. Use when: Searching differential/linear trails, integral/division properties, impossible transitions, ARX characteristics, boomerang components, algebraic solutions, meet-in-the-middle cuts, or other combinatorial structures with a solver or custom search."
+description: "Audits exact or relaxed models of symmetric primitives used in solver searches. Checks a differential or linear trail model, its constraints, objective, and the correspondence between a reported solution and the original primitive."
 metadata:
   version: "0.1"
   display-name: "Automated Search Model Builder"

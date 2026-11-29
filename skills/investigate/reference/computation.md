@@ -37,13 +37,29 @@ Resolve each required capability in this order:
 5. Use an already configured, permission-controlled remote compute or SSH
    resource when the local options are absent, licensed only on the remote host,
    or materially unsuitable for the workload.
-6. If no suitable route exists, mark the computation `BLOCKED` or `NOT CHECKED`
-   and name the missing capability and the claims it affects.
+6. If every route lacks a required tool or permission, mark the affected
+   computation `BLOCKED` or `NOT CHECKED` and name the missing dependency.
+   When estimated time or memory is the obstacle, use a representative pilot
+   within the available budget to decide what is feasible.
 
 Do not install over a suitable existing tool. Do not mutate an environment while
 another computation is using it. Wait for environment creation or package
 operations to finish, then run a minimal version and functionality check before
 the real workload.
+
+## Measure time and memory
+
+For an expensive exact computation, measure elapsed time and peak memory on
+a smaller instance with the same structure, field and representation. Record
+the actual input size, backend and limits. When scaling determines feasibility,
+check the estimate against a second size. Keep projected costs distinct from
+measurements and identify the operation that exhausted a limit.
+
+For large rank, kernel or echelon-form computations, the [small-field rank
+guide](rank-over-small-fields.md) covers packed storage, elimination workspace
+and when a subset of rows proves the required rank. If a computation fits the
+project’s resources, use its configured compute provider and retain intermediate
+results when the backend supports resumption.
 
 ## Choose the implementation on its merits
 

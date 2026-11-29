@@ -1,6 +1,6 @@
 ---
 name: analyze-paper
-description: Work out whether a paper proves what it claims — separate the informal claim from the theorem, name the notion and the model, run the mismatch checklist, carry the reduction's loss into the concrete parameters, and say which claims are worth settling. Use when asked to audit whether a paper or security argument supports its claims. Reading or applying a published result alone does not assign this audit.
+description: "Audit whether a cryptography paper proves its stated claim. Compare the informal claim with the theorem, security notion, model and reduction loss at concrete parameters. Use when assessing the paper’s correctness is the assignment."
 license: Apache-2.0
 ---
 

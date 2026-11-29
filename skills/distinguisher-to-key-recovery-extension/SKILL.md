@@ -1,6 +1,6 @@
 ---
 name: distinguisher-to-key-recovery-extension
-description: "Attempts to extend a structural property or distinguisher into a key/state-recovery attack with explicit round boundaries, filtering, ranking, false positives, and verification. Use when: A differential, linear, integral, zero-correlation, impossible, boomerang, algebraic, or other property exists but the security claim concerns key/state recovery or full-round use."
+description: "Audits the relationship between a published symmetric distinguisher and a key- or state-recovery claim. Checks round coverage, assumptions, success probability, false positives and cost for each claim."
 metadata:
   version: "0.1"
   display-name: "Distinguisher to Key/State Recovery Extension"

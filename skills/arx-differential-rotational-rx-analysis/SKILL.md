@@ -1,6 +1,6 @@
 ---
 name: arx-differential-rotational-rx-analysis
-description: "Analyzes addition–rotation–XOR designs with exact carry-aware differential models, rotational/RX properties, constants, key schedules, and hybrid attacks. Use when: The target is dominated by modular addition/subtraction, rotation, and XOR, or when XOR-only trail models fail to capture carries and rotational structure."
+description: "Reviews differential, rotational and RX results for addition-rotation-XOR (ARX) designs. Covers carry dependencies, modular addition, round constants and key schedules."
 metadata:
   version: "0.1"
   display-name: "ARX Differential, Rotational, and RX Analysis"

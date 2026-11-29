@@ -1,6 +1,6 @@
 ---
 name: stream-cipher-analysis
-description: "Analyzes initialization and keystream generation using correlation, algebraic/cube, guess-and-determine, state recovery, resynchronization, and time-memory-data attacks. Use when: The target generates keystream or a stateful output from a key and IV/nonce, including synchronous stream ciphers, LFSR/NLFSR constructions, filter/combiner generators, ARX state machines, or stream-like modes."
+description: "Reviews stream ciphers, initialization and keystream generation from a key and IV. Covers LFSR and NLFSR state models, correlation, algebraic properties, resynchronization and reported time-memory-data tradeoffs."
 metadata:
   version: "0.1"
   display-name: "Stream Cipher Analysis"

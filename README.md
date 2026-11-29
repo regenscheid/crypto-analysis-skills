@@ -6,6 +6,8 @@ portable `SKILL.md` core suitable for other Agent Skills hosts.
 
 The complete catalog is meant to be installed. Skill names and descriptions
 participate in routing; full skill bodies and bundled references load on demand.
+Keep each `SKILL.md` frontmatter description to 300 characters or fewer, the
+catalog convention shared with Cryptography Atlas. The skill audit checks this limit.
 Use a dedicated cryptography profile or organization so unrelated science tasks
 do not have to route across this catalog.
 
@@ -97,6 +99,13 @@ The flat `skills/` layout is the compatibility boundary. Logical grouping lives
 in the domain orchestrators and `config/skill-registry.json`, while the runtime
 continues to see ordinary sibling skill directories.
 
+Each domain router links to an alphabetical index of its specialists. The
+entries use the exact installed skill names and include a one-sentence scope.
+Open the [formal methods](skills/formal-methods-router/references/skill-family.md),
+[public-key](skills/public-key-cryptanalysis-orchestrator/references/skill-family.md)
+or [symmetric](skills/symmetric-cryptanalysis-orchestrator/references/skill-family.md)
+index when looking up a name.
+
 ## Claude Science and CScience
 
 Install every directory under `skills/` into the skill location used by the
@@ -147,6 +156,13 @@ python3 tools/score_routing_response.py find-fn-dsa-issues response.md --trace t
 
 The trace option is important: a polished report that merely mentions a skill
 does not prove the runtime loaded it.
+
+The [November 2026 CScience discovery comparison](tests/local-host-evaluation-20261129.md)
+records search results for the original and revised packs and checks that the
+three installed indexes open. To compare another harness, submit the queries in
+[the portable discovery cases](tests/portable-discovery-cases.json) to its native
+skill search and record the rank of each expected name. Record any subsequent
+body load separately.
 
 ## Optional local backends
 
@@ -212,7 +228,7 @@ visible without pretending it came from the staged pack.
 
 ### `config/skill-registry.json`
 
-This is the public identity contract for all installed skills, including the ten
+This is the public identity contract for all installed skills, including the 11
 core skills. It is generated directly from the installed `SKILL.md` files and
 contains only:
 
@@ -256,6 +272,7 @@ tool can produce it as disposable build output without changing runtime behavior
 |---|---|---|---|
 | `import_skill_packs.py` | Extracted packs under `.agents/`, or installed skills when checking | Copies self-contained skills into `skills/`; writes, verifies, or explicitly refreshes installed hashes in `config/imported-skills.json` | Performing a fresh import, verifying imported trees, or recording a reviewed local divergence |
 | `audit_skills.py` | Skills, README, test guides, routing cases, Claude Science adapter contract and import manifest | Regenerates the registry and inventory. Checks identifiers, metadata, linked files and headings, and the adapter contract. | After any skill change and before committing |
+| `family_tables.py` | Canonical registry and installed skill descriptions | Generates the three specialist indexes and their router links. The `--check` option detects stale output. | After changing a specialist’s name, domain or description |
 | `replay_proofs.py` | Bundled proof sources, certificates and pinned toolchains | Runs the selected checkers and records their logs and verdicts in a new directory | Replaying a proof example or checking its rejection cases |
 | `check_cscience_probe.py` | A captured CScience response and optional runtime trace | Exact-response check plus optional normalized load-event evidence; see `tests/evaluation-contract.md` | Testing a particular model alias and effort configuration |
 | `score_routing_response.py` | A routing case, captured investigation response, and optional trace | Report-format smoke check plus optional normalized load-event evidence; scientific progress is not assessed | Comparing Claude/GPT behavior or reproducing a routing regression |
@@ -294,16 +311,24 @@ Run the deterministic checks from the repository root:
 ```bash
 python3 tools/import_skill_packs.py --check
 python3 tools/audit_skills.py
+python3 tools/family_tables.py --check
 python3 -m unittest discover -s tests
 python3 skills/workbench-knowledge/scripts/knowledge.py --selftest
 python3 skills/workbench-knowledge/scripts/board.py --selftest
 ```
 
-The first command verifies that the imported trees still match their recorded
-hashes. The second validates all installed skills and regenerates the registry
-and inventory. The last two check append preservation, concurrent ID
-uniqueness, board reduction, and the independent-check gate. All should
-succeed before a release.
+The import check verifies the recorded tree hashes. The audit validates the
+installed skills and regenerates the registry and inventory. The family-table
+check verifies the indexes against that registry and the skill descriptions.
+The two workbench self-tests cover append preservation, concurrent ID
+uniqueness, board reduction and the independent-check gate.
+
+After changing a specialist’s name or domain, regenerate the registry with
+`python3 tools/audit_skills.py`. After changing its name, domain or description,
+run `python3 tools/family_tables.py` and review the generated files alongside
+the skill diff. Record reviewed changes to imported trees with
+`python3 tools/import_skill_packs.py --accept-installed-changes`, then run the
+standard validation above.
 
 To reproduce an import from a fresh local `.agents` staging area, run
 `python3 tools/import_skill_packs.py`. The importer refuses to overwrite an

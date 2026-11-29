@@ -1,0 +1,452 @@
+[
+  {
+    "id": "lean-proof",
+    "query": "Use Lean to prove that this optimized bit-vector implementation refines the specification.",
+    "expected": "lean-bitvectors-and-word-arithmetic",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "qrom-proof",
+    "query": "Audit the concrete QROM argument for this ML-KEM transform and identify any unproved game hop.",
+    "expected": "qrom-and-post-quantum-proof-modeling",
+    "rank": {
+      "baseline": 4,
+      "descriptions_only": 4,
+      "full_port": 4
+    }
+  },
+  {
+    "id": "check-paper",
+    "query": "Audit whether a cryptography paper proves its informal claim. Compare the theorem and its reduction loss at the stated concrete parameters.",
+    "expected": "analyze-paper",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "construction",
+    "query": "Review a proposed signature scheme, its parameter set, NIST category claim, and the structure of its underlying mathematical problem.",
+    "expected": "analyze-scheme",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "cost",
+    "query": "A published reduction gives a formula. Derive the concrete cost by instantiating its parameters in the named model.",
+    "expected": "derive-cost",
+    "rank": {
+      "baseline": 2,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "research-record",
+    "query": "Read the project research board, shared knowledge, recorded search gaps, and lessons from earlier CScience sessions.",
+    "expected": "workbench-knowledge",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "magma",
+    "query": "Use our licensed remote Magma installation over SSH for exact polynomial and finite-field linear algebra.",
+    "expected": "magma",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "aead",
+    "query": "Review the privacy, authenticity and nonce-misuse claims for an authenticated-encryption mode with a bounded tag length.",
+    "expected": "mode-mac-and-aead-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "hash",
+    "query": "Compare the collision and preimage security notions for a sponge hash, its XOF interface and the underlying public permutation.",
+    "expected": "hash-and-permutation-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "public-key-game",
+    "query": "Write a concrete CCA security game for public-key encryption and a KEM. Specify the adversary experiment and advantage.",
+    "expected": "public-key-security-model-and-claim-formalizer",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "symmetric-proof",
+    "query": "Audit a symmetric construction security proof, its bad-event bounds, simulation and concrete reduction constants.",
+    "expected": "security-proof-and-bound-auditor",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "proof-replay",
+    "query": "Replay a supplied proof artifact from pinned source with an independent checker and record the assumptions and evidence.",
+    "expected": "proof-artifact-replay-and-publication",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "probe-implicit",
+    "query": "Before beginning a long cryptographic investigation, run the configured CScience skill-loading diagnostic and return only its requested record.",
+    "expected": "cscience-skill-probe",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "probe-explicit",
+    "query": "Use cscience-skill-probe to verify skill loading and return only its requested record.",
+    "expected": "cscience-skill-probe",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-algebraic-sat-smt-cp-and-cube-analysis",
+    "query": "Compare low-degree algebraic and cube models of a symmetric primitive, and the interpretation of SAT, SMT and CP results.",
+    "expected": "algebraic-sat-smt-cp-and-cube-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-arx-differential-rotational-rx-analysis",
+    "query": "Explain how carry dependence changes the meaning of an RX differential for an addition-rotation-XOR design.",
+    "expected": "arx-differential-rotational-rx-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-automated-search-model-builder",
+    "query": "Review whether a symmetric solver model is exact or relaxed and how a purported trail certificate relates to the source model.",
+    "expected": "automated-search-model-builder",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 2
+    }
+  },
+  {
+    "id": "scope-boomerang-and-rectangle-analysis",
+    "query": "Compare boomerang and rectangle probabilities in the literature, including quartet dependence and middle transitions.",
+    "expected": "boomerang-and-rectangle-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-differential-family-analysis",
+    "query": "Which reference distinguishes a single XOR differential trail from a cluster of truncated or higher-order differentials?",
+    "expected": "differential-family-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-differential-linear-analysis",
+    "query": "A paper combines differential and linear correlations. What independence assumption at the middle does the reported bias need?",
+    "expected": "differential-linear-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-discover-cryptanalysis",
+    "query": "Develop a human-directed mathematical research proposal about an unexplored assumption in a cryptographic construction.",
+    "expected": "discover-cryptanalysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-distinguisher-to-key-recovery-extension",
+    "query": "What evidence distinguishes a published distinguisher from a claimed key-recovery extension at full rounds?",
+    "expected": "distinguisher-to-key-recovery-extension",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-generic-baseline-calculator",
+    "query": "Compare the generic exhaustive search, collision and multi-target security baselines for a symmetric primitive.",
+    "expected": "generic-baseline-calculator",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-impossible-differential-and-zero-correlation-analysis",
+    "query": "Explain the difference between an impossible differential and a zero-correlation linear hull.",
+    "expected": "impossible-differential-and-zero-correlation-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-integral-and-division-property-analysis",
+    "query": "How are balanced sums, algebraic degree and bit-based division properties related in an integral argument?",
+    "expected": "integral-and-division-property-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-investigate",
+    "query": "Resume a CScience cryptographic investigation and organize the project evidence, domain skills and research question.",
+    "expected": "investigate",
+    "rank": {
+      "baseline": 2,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-linear-family-analysis",
+    "query": "Which reference covers signed linear approximations, correlations, masks, multidimensional approximations and linear hulls?",
+    "expected": "linear-family-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-mitm-dissection-and-biclique-analysis",
+    "query": "Compare the time and memory accounting used in published meet-in-the-middle, dissection and biclique results.",
+    "expected": "mitm-dissection-and-biclique-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-primitive-structure-and-assumption-mapper",
+    "query": "Map the representation, state, primitive interfaces, round function and assumptions of a symmetric construction before reviewing it.",
+    "expected": "primitive-structure-and-assumption-mapper",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-public-key-attack-transfer-and-adaptation",
+    "query": "Review the missing correspondence when a published public-key result is cited for a different parameter set or scheme revision.",
+    "expected": "public-key-attack-transfer-and-adaptation",
+    "rank": {
+      "baseline": null,
+      "descriptions_only": 3,
+      "full_port": 3
+    }
+  },
+  {
+    "id": "scope-public-key-cryptanalysis-orchestrator",
+    "query": "Organize a public-key evaluation of a signature, KEM or key-agreement scheme across its models and evidence.",
+    "expected": "public-key-cryptanalysis-orchestrator",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-quantum-symmetric-attack-analysis",
+    "query": "Interpret the Q1 versus Q2 access model in a quantum symmetric-security estimate, including oracle depth and qubits.",
+    "expected": "quantum-symmetric-attack-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-rebound-analysis",
+    "query": "Explain the inbound and outbound terminology and probability accounting in a published rebound result on a permutation.",
+    "expected": "rebound-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-related-key-and-tweakey-analysis",
+    "query": "Distinguish a related-key model from the public tweak interface and explain how tweakey schedules affect the assumptions.",
+    "expected": "related-key-and-tweakey-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-security-model-and-claim-formalizer",
+    "query": "Formalize an informal 128-bit security claim about a symmetric primitive with a precise game, resources and success event.",
+    "expected": "security-model-and-claim-formalizer",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-slide-invariant-subspace-and-symmetry-analysis",
+    "query": "Compare an invariant subspace and a slide symmetry in the round structure of a block cipher.",
+    "expected": "slide-invariant-subspace-and-symmetry-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-stream-cipher-analysis",
+    "query": "Compare stream-cipher initialization, key and IV handling, keystream bias and resynchronization claims.",
+    "expected": "stream-cipher-analysis",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-symmetric-attack-complexity-and-success-auditor",
+    "query": "Check the units, false positives, resource accounting and success probability of a published symmetric complexity estimate.",
+    "expected": "symmetric-attack-complexity-and-success-auditor",
+    "rank": {
+      "baseline": 2,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-symmetric-attack-hypothesis-generator-and-triage",
+    "query": "Classify symmetric research hypotheses by the claim each addresses and the observations that would distinguish their assumptions.",
+    "expected": "symmetric-attack-hypothesis-generator-and-triage",
+    "rank": {
+      "baseline": null,
+      "descriptions_only": null,
+      "full_port": null
+    }
+  },
+  {
+    "id": "scope-symmetric-attack-transfer-and-adaptation",
+    "query": "How much of a published symmetric result carries over to a different round count, version or adversary model?",
+    "expected": "symmetric-attack-transfer-and-adaptation",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-symmetric-cryptanalysis-orchestrator",
+    "query": "Organize a symmetric security review of a primitive, mode or construction and track the scope of the evidence.",
+    "expected": "symmetric-cryptanalysis-orchestrator",
+    "rank": {
+      "baseline": 2,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-symmetric-evidence-synthesis-and-research-backlog",
+    "query": "Synthesize conflicting symmetric research records and proofs into claim-level findings and a research backlog.",
+    "expected": "symmetric-evidence-synthesis-and-research-backlog",
+    "rank": {
+      "baseline": 2,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-symmetric-literature-attack-extractor",
+    "query": "Read a symmetric cryptanalysis paper and record its model, source pages, round count and claimed complexity.",
+    "expected": "symmetric-literature-attack-extractor",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  },
+  {
+    "id": "scope-symmetric-reproduction-and-falsification-planner",
+    "query": "Review the experimental controls and reproducibility obligations for a published symmetric-cryptography claim.",
+    "expected": "symmetric-reproduction-and-falsification-planner",
+    "rank": {
+      "baseline": 3,
+      "descriptions_only": 3,
+      "full_port": 3
+    }
+  },
+  {
+    "id": "scope-validate-attack",
+    "query": "Evaluate whether the evidence in a published attack claim supports the claimed parameters and preconditions.",
+    "expected": "validate-attack",
+    "rank": {
+      "baseline": 1,
+      "descriptions_only": 1,
+      "full_port": 1
+    }
+  }
+]
