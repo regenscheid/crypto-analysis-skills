@@ -91,6 +91,9 @@ linked skills are relevant reading, not mandatory invocations.
 
 Look in the connected paper library first, including for a paper named by
 its ePrint number. Open the pages that support the claim. [Retrieval guide](reference/tools.md)
+For a literature survey, search separately for foundational and recent work
+and screen beyond the first page. If a paper library is available, use its
+[filters and paging options](reference/library-search.md).
 
 Begin a source and prior-art track before expensive computation or original
 attack development. When source normalization is part of the assignment, load the domain literature

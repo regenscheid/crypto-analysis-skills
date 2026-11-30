@@ -2,7 +2,7 @@
   "description_words": 3990,
   "errors": 0,
   "schema_version": 1,
-  "skill_body_lines": 13714,
+  "skill_body_lines": 13717,
   "skill_count": 162,
   "skills": [
     {
@@ -553,7 +553,7 @@
       "description": "Start or resume a cryptographic investigation in Claude Science or CScience. Identify the question, target and research mode, connect source evidence to the relevant mathematical or proof skills, and record the outcome in the project.",
       "description_words": 35,
       "domain": "core",
-      "lines": 250,
+      "lines": 253,
       "missing_relative_links": [],
       "name": "investigate"
     },

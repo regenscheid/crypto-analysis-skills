@@ -19,11 +19,16 @@ open the exact source. Record unavailable coverage in the source-grounding
 record. The [Claude Science environment guide](environment.md) describes how
 text, page links and file content reach the kernel through the remote connector.
 
+For a survey, search an earlier period and recent first postings separately.
+The [library search guide](library-search.md) shows how to choose filters,
+retrieve larger pages, and reorder or page a saved set.
+
 ## Reference capability map
 
 | Capability | Reference deployment | Acceptable equivalent |
 |---|---|---|
 | Find a paper or identify library holdings | `library-mcp` offers `find_papers(query)` | ePrint or a scholarly index |
+| Find passages across held papers | `search_library(query)` groups matching passages by paper | Full-text archive or search within supplied papers |
 | Read or locate a result | `library-mcp` offers `search_in_paper(identifier, phrase)`, `paper_statements(identifier)` and `read_paper(identifier, start_page=1, page_count=1)`. Pages start at 1. | Read the corresponding PDF or HTML section |
 | Follow citations | `library-mcp` offers `paper_references(identifier)` and `related_papers(identifier, relation="cited_by")` | Bibliography or citation index |
 | Find a preprint, its metadata or PDF | `e-print-mcp` offers `search_eprint`, `recent_eprint`, `get_eprint` and `eprint_file` | Domain search, DOI or source PDF |
